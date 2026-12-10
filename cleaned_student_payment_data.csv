@@ -1,0 +1,801 @@
+﻿respondent_id,age,gender,department,year_level,primary_payment_method,preferred_payment_platform,payment_frequency,primary_reason,ease_of_use,security_concern,satisfaction_level,most_common_transaction,monthly_spending_range_bdt,uses_digital_payment,transaction_issue_frequency,recommend_digital_payment
+R0001,21,Male,Business Administration,4th Year,Mobile Wallet,Rocket,Weekly,Cashback/Offers,Difficult,Neutral,Satisfied,Other,"Below ৳1,000",Yes,Never,Probably
+R0002,20,Male,Economics,1st Year,Debit/Credit Card,Mastercard,Monthly,Rewards,Difficult,Concerned,Very Satisfied,Shopping,"৳1,000–৳3,000",Yes,Never,Probably
+R0003,21,Male,Computer Science,1st Year,Mobile Wallet,Nagad,Monthly,Wide Acceptance,Easy,Very Concerned,Satisfied,Transport,"৳1,000–৳3,000",Yes,Never,Definitely
+R0004,23,Female,Computer Science,4th Year,Debit/Credit Card,Mastercard,Occasionally,Rewards,Easy,Very Concerned,Dissatisfied,Food and Drinks,"Above ৳10,000",Yes,Never,Not Sure
+R0005,19,Female,Computer Science,1st Year,Mobile Wallet,bKash,Monthly,Convenience,Easy,Concerned,Satisfied,Tuition/University Fees,"Above ৳10,000",Yes,Often,Definitely
+R0006,20,Female,Electrical Engineering,3rd Year,Debit/Credit Card,Amex,Several Times a Week,Security,Neutral,Not Concerned,Very Satisfied,Other,"৳3,001–৳5,000",Yes,Never,Not Sure
+R0007,20,Male,Law,2nd Year,Internet Banking,Bank App,Occasionally,Security,Neutral,Concerned,Neutral,Transport,"৳5,001–৳10,000",Yes,Never,Definitely
+R0008,23,Male,Business Administration,4th Year,Mobile Wallet,Upay,Weekly,Convenience,Very Easy,Concerned,Satisfied,Utility Bills,"Above ৳10,000",Yes,Never,Probably Not
+R0009,21,Male,English,1st Year,Internet Banking,Bank Website,Daily,Convenience,Difficult,Neutral,Very Satisfied,Food and Drinks,"৳5,001–৳10,000",Yes,Rarely,Probably Not
+R0010,21,Prefer not to say,Accounting,3rd Year,Cash,Cash,Monthly,Wide Acceptance,Easy,Not Concerned,Satisfied,Transport,"৳3,001–৳5,000",No,Never,Probably
+R0011,22,Female,Pharmacy,4th Year,Bank Transfer,BEFTN/RTGS,Weekly,Suitable for Large Payments,Very Easy,Not Concerned,Satisfied,Tuition/University Fees,"৳5,001–৳10,000",Yes,Never,Not Sure
+R0012,19,Male,Law,3rd Year,Mobile Wallet,Rocket,Weekly,Speed,Easy,Not Concerned,Neutral,Food and Drinks,"৳3,001–৳5,000",Yes,Rarely,Definitely
+R0013,20,Prefer not to say,Economics,2nd Year,Cash,Cash,Monthly,Wide Acceptance,Easy,Neutral,Satisfied,Tuition/University Fees,"Below ৳1,000",No,Rarely,Not Sure
+R0014,24,Female,Electrical Engineering,4th Year,Bank Transfer,BEFTN/RTGS,Weekly,Suitable for Large Payments,Neutral,Neutral,Dissatisfied,Transport,"৳3,001–৳5,000",Yes,Sometimes,Probably
+R0015,22,Female,Computer Science,4th Year,Mobile Wallet,bKash,Several Times a Week,Speed,Neutral,Not Concerned,Satisfied,Tuition/University Fees,"৳5,001–৳10,000",Yes,Never,Probably
+R0016,22,Female,Electrical Engineering,3rd Year,Mobile Wallet,Upay,Several Times a Week,Cashback/Offers,Neutral,Not Concerned,Neutral,Shopping,"৳3,001–৳5,000",Yes,Rarely,Probably
+R0017,20,Male,Computer Science,1st Year,Mobile Wallet,Upay,Weekly,Cashback/Offers,Neutral,Very Concerned,Neutral,Other,"৳3,001–৳5,000",Yes,Never,Definitely
+R0018,22,Male,Accounting,3rd Year,Mobile Wallet,Nagad,Weekly,Speed,Very Difficult,Neutral,Dissatisfied,Food and Drinks,"৳5,001–৳10,000",Yes,Rarely,Probably
+R0019,22,Female,Accounting,4th Year,Bank Transfer,Branch Counter,Daily,Suitable for Large Payments,Very Easy,Neutral,Neutral,Shopping,"Below ৳1,000",Yes,Sometimes,Probably
+R0020,20,Male,Accounting,3rd Year,Mobile Wallet,Rocket,Several Times a Week,Convenience,Easy,Not Concerned,Dissatisfied,Food and Drinks,"Below ৳1,000",Yes,Never,Definitely
+R0021,18,Female,Economics,2nd Year,Debit/Credit Card,Mastercard,Monthly,Security,Easy,Concerned,Very Satisfied,Transport,"৳3,001–৳5,000",Yes,Often,Probably
+R0022,20,Male,Computer Science,4th Year,Debit/Credit Card,Amex,Occasionally,Convenience,Neutral,Neutral,Satisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Rarely,Not Sure
+R0023,19,Female,English,1st Year,Mobile Wallet,Rocket,Monthly,Cashback/Offers,Easy,Not Concerned,Satisfied,Utility Bills,"৳1,000–৳3,000",Yes,Never,Probably
+R0024,21,Male,Business Administration,2nd Year,Debit/Credit Card,Amex,Monthly,Online Payment,Easy,Very Concerned,Neutral,Shopping,"৳1,000–৳3,000",Yes,Rarely,Definitely
+R0025,22,Female,Computer Science,4th Year,Mobile Wallet,Upay,Weekly,Convenience,Easy,Concerned,Satisfied,Shopping,"৳5,001–৳10,000",Yes,Never,Probably
+R0026,23,Male,Computer Science,3rd Year,Mobile Wallet,Nagad,Several Times a Week,Cashback/Offers,Easy,Neutral,Neutral,Other,"Above ৳10,000",Yes,Rarely,Probably
+R0027,18,Female,Accounting,1st Year,Mobile Wallet,Nagad,Weekly,Wide Acceptance,Difficult,Not Concerned,Very Satisfied,Transport,"৳1,000–৳3,000",Yes,Never,Definitely
+R0028,19,Male,Economics,3rd Year,Mobile Wallet,Upay,Several Times a Week,Speed,Easy,Not Concerned,Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Often,Probably
+R0029,23,Male,Computer Science,4th Year,Bank Transfer,BEFTN/RTGS,Monthly,Convenience,Easy,Concerned,Very Satisfied,Utility Bills,"৳1,000–৳3,000",Yes,Sometimes,Probably Not
+R0030,24,Female,Accounting,4th Year,Bank Transfer,Bank App,Weekly,Suitable for Large Payments,Easy,Not Concerned,Satisfied,Tuition/University Fees,"Below ৳1,000",Yes,Sometimes,Probably
+R0031,20,Male,Accounting,2nd Year,Bank Transfer,BEFTN/RTGS,Monthly,Direct Payment,Easy,Not Concerned,Dissatisfied,Shopping,"৳3,001–৳5,000",Yes,Rarely,Not Sure
+R0032,18,Female,Law,1st Year,Bank Transfer,Branch Counter,Monthly,Convenience,Easy,Concerned,Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Sometimes,Not Sure
+R0033,20,Female,Electrical Engineering,1st Year,Cash,Cash,Weekly,No Internet Required,Neutral,Not Concerned,Satisfied,Tuition/University Fees,"৳5,001–৳10,000",No,Never,Definitely
+R0034,21,Female,Economics,1st Year,Internet Banking,Bank Website,Daily,Suitable for Large Payments,Easy,Concerned,Very Dissatisfied,Food and Drinks,"Below ৳1,000",Yes,Never,Not Sure
+R0035,18,Female,Accounting,1st Year,Mobile Wallet,Upay,Monthly,Convenience,Easy,Concerned,Neutral,Shopping,"৳3,001–৳5,000",Yes,Never,Definitely
+R0036,19,Female,Pharmacy,2nd Year,Bank Transfer,Bank App,Occasionally,Security,Very Easy,Neutral,Very Satisfied,Other,"Below ৳1,000",Yes,Rarely,Definitely
+R0037,23,Male,Economics,4th Year,Mobile Wallet,Upay,Several Times a Week,Speed,Neutral,Concerned,Satisfied,Transport,"৳3,001–৳5,000",Yes,Never,Probably
+R0038,20,Female,Computer Science,2nd Year,Bank Transfer,BEFTN/RTGS,Weekly,Suitable for Large Payments,Difficult,Neutral,Neutral,Food and Drinks,"৳3,001–৳5,000",Yes,Never,Definitely
+R0039,18,Male,Law,1st Year,Mobile Wallet,Upay,Weekly,Easy Transaction Records,Easy,Neutral,Very Satisfied,Shopping,"৳1,000–৳3,000",Yes,Rarely,Probably Not
+R0040,22,Male,Accounting,4th Year,Mobile Wallet,Nagad,Daily,Speed,Neutral,Concerned,Very Satisfied,Shopping,"Below ৳1,000",Yes,Never,Probably Not
+R0041,19,Male,English,2nd Year,Internet Banking,Bank App,Several Times a Week,Security,Easy,Neutral,Neutral,Food and Drinks,"৳1,000–৳3,000",Yes,Never,Definitely
+R0042,18,Female,Accounting,1st Year,Mobile Wallet,bKash,Occasionally,Wide Acceptance,Difficult,Not Concerned,Dissatisfied,Transport,"৳1,000–৳3,000",Yes,Rarely,Probably
+R0043,21,Female,Accounting,3rd Year,Bank Transfer,Bank App,Weekly,Convenience,Very Easy,Not Concerned,Satisfied,Utility Bills,"৳5,001–৳10,000",Yes,Rarely,Probably
+R0044,18,Female,English,1st Year,Cash,Cash,Monthly,No Internet Required,Very Difficult,Neutral,Very Satisfied,Food and Drinks,"৳1,000–৳3,000",No,Never,Not Sure
+R0045,19,Male,Accounting,1st Year,Bank Transfer,Bank App,Several Times a Week,Direct Payment,Neutral,Neutral,Very Satisfied,Transport,"৳3,001–৳5,000",Yes,Rarely,Definitely
+R0046,21,Male,Computer Science,4th Year,Cash,Cash,Occasionally,No Transaction Fee,Very Difficult,Neutral,Neutral,Tuition/University Fees,"Above ৳10,000",No,Rarely,Probably Not
+R0047,21,Female,Economics,2nd Year,Mobile Wallet,Nagad,Occasionally,Convenience,Easy,Concerned,Satisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Sometimes,Definitely
+R0048,20,Female,Accounting,3rd Year,Mobile Wallet,Upay,Weekly,Wide Acceptance,Very Easy,Neutral,Very Satisfied,Other,"৳5,001–৳10,000",Yes,Rarely,Not Sure
+R0049,20,Male,English,2nd Year,Mobile Wallet,Upay,Occasionally,Convenience,Neutral,Not Concerned,Very Satisfied,Tuition/University Fees,"Below ৳1,000",Yes,Rarely,Definitely
+R0050,20,Female,Economics,4th Year,Debit/Credit Card,Amex,Occasionally,Security,Very Easy,Not Concerned,Satisfied,Shopping,"৳1,000–৳3,000",Yes,Never,Not Sure
+R0051,19,Male,Economics,1st Year,Bank Transfer,Bank App,Weekly,Suitable for Large Payments,Neutral,Neutral,Dissatisfied,Shopping,"Below ৳1,000",Yes,Rarely,Definitely
+R0052,21,Prefer not to say,Computer Science,4th Year,Mobile Wallet,Upay,Monthly,Speed,Easy,Neutral,Neutral,Utility Bills,"৳3,001–৳5,000",Yes,Never,Probably
+R0053,20,Female,Computer Science,3rd Year,Mobile Wallet,bKash,Occasionally,Convenience,Very Easy,Neutral,Satisfied,Tuition/University Fees,"Above ৳10,000",Yes,Sometimes,Definitely
+R0054,22,Female,Computer Science,4th Year,Bank Transfer,Bank App,Monthly,Convenience,Easy,Neutral,Neutral,Transport,"Below ৳1,000",Yes,Never,Probably
+R0055,20,Female,Computer Science,1st Year,Cash,Cash,Monthly,Wide Acceptance,Very Easy,Concerned,Dissatisfied,Food and Drinks,"৳3,001–৳5,000",No,Rarely,Probably
+R0056,22,Male,English,2nd Year,Mobile Wallet,Rocket,Weekly,Wide Acceptance,Easy,Concerned,Satisfied,Other,"৳3,001–৳5,000",Yes,Often,Not Sure
+R0057,19,Male,Economics,1st Year,Bank Transfer,Bank App,Weekly,Suitable for Large Payments,Very Easy,Neutral,Satisfied,Shopping,"Below ৳1,000",Yes,Never,Probably Not
+R0058,22,Male,Computer Science,4th Year,Cash,Cash,Weekly,No Internet Required,Very Easy,Concerned,Very Satisfied,Food and Drinks,"Above ৳10,000",No,Never,Not Sure
+R0059,19,Female,Business Administration,2nd Year,Cash,Cash,Weekly,Wide Acceptance,Very Easy,Concerned,Very Satisfied,Other,"Above ৳10,000",No,Rarely,Definitely
+R0060,18,Female,Electrical Engineering,1st Year,Bank Transfer,Bank App,Weekly,Security,Neutral,Very Concerned,Very Satisfied,Transport,"৳1,000–৳3,000",Yes,Never,Not Sure
+R0061,22,Male,Computer Science,3rd Year,Debit/Credit Card,Amex,Several Times a Week,Rewards,Neutral,Neutral,Satisfied,Shopping,"৳1,000–৳3,000",Yes,Never,Probably
+R0062,21,Male,Accounting,4th Year,Bank Transfer,Bank App,Daily,Security,Easy,Neutral,Neutral,Transport,"৳3,001–৳5,000",Yes,Never,Probably
+R0063,23,Female,Computer Science,3rd Year,Debit/Credit Card,Amex,Weekly,Rewards,Easy,Neutral,Satisfied,Transport,"৳5,001–৳10,000",Yes,Never,Probably
+R0064,18,Male,Business Administration,1st Year,Mobile Wallet,bKash,Weekly,Cashback/Offers,Neutral,Concerned,Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Sometimes,Probably
+R0065,20,Male,Law,2nd Year,Mobile Wallet,bKash,Monthly,Easy Transaction Records,Difficult,Not Concerned,Neutral,Utility Bills,"Below ৳1,000",Yes,Sometimes,Definitely
+R0066,21,Female,Pharmacy,3rd Year,Bank Transfer,BEFTN/RTGS,Monthly,Convenience,Neutral,Neutral,Satisfied,Food and Drinks,"Below ৳1,000",Yes,Rarely,Definitely
+R0067,19,Male,Business Administration,2nd Year,Cash,Cash,Several Times a Week,Personal Preference,Easy,Neutral,Dissatisfied,Food and Drinks,"Above ৳10,000",No,Never,Not Sure
+R0068,19,Female,Computer Science,1st Year,Cash,Cash,Weekly,No Internet Required,Difficult,Concerned,Satisfied,Food and Drinks,"Above ৳10,000",No,Sometimes,Definitely
+R0069,20,Female,English,2nd Year,Bank Transfer,Bank App,Several Times a Week,Direct Payment,Easy,Neutral,Satisfied,Other,"৳5,001–৳10,000",Yes,Never,Not Sure
+R0070,20,Male,Accounting,2nd Year,Bank Transfer,Branch Counter,Several Times a Week,Suitable for Large Payments,Easy,Neutral,Very Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Never,Not Sure
+R0071,19,Male,Economics,1st Year,Internet Banking,Bank App,Weekly,Convenience,Easy,Neutral,Neutral,Food and Drinks,"৳1,000–৳3,000",Yes,Sometimes,Not Sure
+R0072,22,Male,Computer Science,3rd Year,Cash,Cash,Occasionally,No Internet Required,Easy,Neutral,Very Dissatisfied,Tuition/University Fees,"Below ৳1,000",No,Never,Definitely
+R0073,25,Male,Electrical Engineering,4th Year,Bank Transfer,Bank App,Weekly,Convenience,Difficult,Concerned,Very Satisfied,Shopping,"৳1,000–৳3,000",Yes,Rarely,Probably Not
+R0074,20,Female,Pharmacy,1st Year,Mobile Wallet,Nagad,Daily,Cashback/Offers,Easy,Neutral,Very Satisfied,Transport,"৳3,001–৳5,000",Yes,Sometimes,Probably
+R0075,23,Male,Law,4th Year,Mobile Wallet,Rocket,Occasionally,Convenience,Easy,Neutral,Satisfied,Transport,"৳1,000–৳3,000",Yes,Never,Not Sure
+R0076,19,Male,Economics,2nd Year,Mobile Wallet,Rocket,Several Times a Week,Cashback/Offers,Very Easy,Neutral,Neutral,Transport,"৳3,001–৳5,000",Yes,Never,Probably
+R0077,18,Female,Business Administration,1st Year,Mobile Wallet,Rocket,Several Times a Week,Wide Acceptance,Easy,Neutral,Dissatisfied,Other,"Below ৳1,000",Yes,Sometimes,Definitely
+R0078,19,Male,Pharmacy,3rd Year,Mobile Wallet,Rocket,Monthly,Wide Acceptance,Very Easy,Neutral,Neutral,Food and Drinks,"Below ৳1,000",Yes,Never,Definitely
+R0079,20,Female,Business Administration,1st Year,Bank Transfer,BEFTN/RTGS,Monthly,Suitable for Large Payments,Neutral,Concerned,Very Satisfied,Utility Bills,"Below ৳1,000",Yes,Never,Probably
+R0080,18,Female,Accounting,2nd Year,Bank Transfer,Branch Counter,Daily,Direct Payment,Neutral,Neutral,Satisfied,Shopping,"৳3,001–৳5,000",Yes,Never,Definitely
+R0081,23,Female,Accounting,4th Year,Mobile Wallet,Nagad,Weekly,Easy Transaction Records,Neutral,Neutral,Very Satisfied,Shopping,"৳3,001–৳5,000",Yes,Never,Not Sure
+R0082,19,Male,English,2nd Year,Bank Transfer,BEFTN/RTGS,Monthly,Direct Payment,Very Easy,Neutral,Dissatisfied,Food and Drinks,"Below ৳1,000",Yes,Rarely,Probably
+R0083,22,Male,Computer Science,4th Year,Mobile Wallet,Rocket,Occasionally,Cashback/Offers,Easy,Neutral,Satisfied,Tuition/University Fees,"৳5,001–৳10,000",Yes,Sometimes,Not Sure
+R0084,20,Male,Business Administration,1st Year,Internet Banking,Bank Website,Weekly,Suitable for Large Payments,Easy,Neutral,Very Satisfied,Utility Bills,"৳3,001–৳5,000",Yes,Never,Not Sure
+R0085,18,Female,Business Administration,1st Year,Mobile Wallet,Nagad,Several Times a Week,Convenience,Very Easy,Not Concerned,Neutral,Tuition/University Fees,"৳1,000–৳3,000",Yes,Rarely,Not Sure
+R0086,19,Female,Economics,2nd Year,Mobile Wallet,bKash,Several Times a Week,Wide Acceptance,Easy,Concerned,Satisfied,Shopping,"৳1,000–৳3,000",Yes,Often,Probably
+R0087,22,Female,Computer Science,4th Year,Cash,Cash,Several Times a Week,No Transaction Fee,Easy,Neutral,Neutral,Other,"৳5,001–৳10,000",No,Often,Not Sure
+R0088,23,Female,Economics,4th Year,Mobile Wallet,Upay,Daily,Cashback/Offers,Very Easy,Neutral,Neutral,Other,"Below ৳1,000",Yes,Never,Definitely
+R0089,20,Male,Economics,1st Year,Mobile Wallet,Nagad,Several Times a Week,Wide Acceptance,Easy,Very Concerned,Very Satisfied,Food and Drinks,"Below ৳1,000",Yes,Rarely,Probably
+R0090,19,Male,Law,1st Year,Cash,Cash,Several Times a Week,No Internet Required,Neutral,Neutral,Satisfied,Tuition/University Fees,"৳1,000–৳3,000",No,Sometimes,Definitely
+R0091,20,Female,Law,2nd Year,Cash,Cash,Monthly,Wide Acceptance,Very Easy,Neutral,Satisfied,Food and Drinks,"Below ৳1,000",No,Rarely,Definitely
+R0092,22,Male,Accounting,2nd Year,Mobile Wallet,Rocket,Occasionally,Speed,Very Difficult,Not Concerned,Very Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Sometimes,Definitely
+R0093,19,Female,Pharmacy,1st Year,Internet Banking,Bank App,Occasionally,Direct Payment,Easy,Not Concerned,Very Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Often,Probably
+R0094,20,Male,Electrical Engineering,1st Year,Mobile Wallet,Nagad,Several Times a Week,Cashback/Offers,Very Difficult,Not Concerned,Neutral,Transport,"৳3,001–৳5,000",Yes,Sometimes,Probably
+R0095,21,Male,Economics,3rd Year,Cash,Cash,Weekly,No Internet Required,Easy,Not Concerned,Dissatisfied,Transport,"৳5,001–৳10,000",No,Sometimes,Probably
+R0096,18,Male,English,2nd Year,Cash,Cash,Several Times a Week,No Internet Required,Neutral,Neutral,Dissatisfied,Food and Drinks,"৳1,000–৳3,000",No,Rarely,Definitely
+R0097,23,Prefer not to say,Economics,4th Year,Mobile Wallet,bKash,Occasionally,Wide Acceptance,Neutral,Very Concerned,Neutral,Food and Drinks,"Above ৳10,000",Yes,Never,Not Sure
+R0098,21,Male,Law,2nd Year,Bank Transfer,BEFTN/RTGS,Monthly,Convenience,Easy,Concerned,Satisfied,Tuition/University Fees,"Above ৳10,000",Yes,Never,Probably
+R0099,20,Male,Accounting,1st Year,Mobile Wallet,Rocket,Monthly,Convenience,Difficult,Not Concerned,Very Satisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Rarely,Definitely
+R0100,20,Male,Economics,3rd Year,Bank Transfer,BEFTN/RTGS,Occasionally,Convenience,Very Easy,Concerned,Satisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Rarely,Probably
+R0101,18,Male,Electrical Engineering,1st Year,Mobile Wallet,Upay,Weekly,Easy Transaction Records,Neutral,Not Concerned,Satisfied,Food and Drinks,"Below ৳1,000",Yes,Never,Probably
+R0102,18,Male,Business Administration,2nd Year,Mobile Wallet,Rocket,Weekly,Cashback/Offers,Easy,Concerned,Neutral,Other,"৳3,001–৳5,000",Yes,Rarely,Not Sure
+R0103,21,Female,Economics,2nd Year,Mobile Wallet,bKash,Weekly,Wide Acceptance,Difficult,Concerned,Satisfied,Food and Drinks,"Above ৳10,000",Yes,Sometimes,Probably
+R0104,20,Female,Computer Science,1st Year,Mobile Wallet,Rocket,Occasionally,Easy Transaction Records,Easy,Concerned,Very Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Rarely,Probably
+R0105,21,Female,Electrical Engineering,4th Year,Cash,Cash,Monthly,Wide Acceptance,Neutral,Concerned,Satisfied,Transport,"৳1,000–৳3,000",No,Sometimes,Probably
+R0106,19,Male,Business Administration,2nd Year,Bank Transfer,Bank App,Several Times a Week,Security,Easy,Concerned,Very Satisfied,Food and Drinks,"Below ৳1,000",Yes,Rarely,Not Sure
+R0107,21,Female,Economics,3rd Year,Mobile Wallet,Upay,Weekly,Convenience,Easy,Neutral,Very Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Often,Definitely
+R0108,21,Male,Electrical Engineering,1st Year,Mobile Wallet,Upay,Daily,Cashback/Offers,Easy,Not Concerned,Satisfied,Food and Drinks,"Below ৳1,000",Yes,Rarely,Definitely
+R0109,22,Female,Economics,3rd Year,Bank Transfer,BEFTN/RTGS,Several Times a Week,Security,Very Easy,Not Concerned,Dissatisfied,Shopping,"Below ৳1,000",Yes,Sometimes,Definitely
+R0110,24,Prefer not to say,Accounting,4th Year,Debit/Credit Card,Amex,Occasionally,Convenience,Easy,Neutral,Very Satisfied,Food and Drinks,"Below ৳1,000",Yes,Never,Probably
+R0111,19,Female,English,1st Year,Mobile Wallet,Rocket,Monthly,Speed,Easy,Neutral,Very Dissatisfied,Shopping,"Above ৳10,000",Yes,Never,Definitely
+R0112,19,Female,Accounting,2nd Year,Mobile Wallet,Rocket,Occasionally,Easy Transaction Records,Neutral,Neutral,Neutral,Shopping,"৳3,001–৳5,000",Yes,Never,Probably
+R0113,21,Male,English,2nd Year,Bank Transfer,BEFTN/RTGS,Daily,Convenience,Easy,Neutral,Dissatisfied,Tuition/University Fees,"৳5,001–৳10,000",Yes,Rarely,Not Sure
+R0114,18,Female,Business Administration,1st Year,Debit/Credit Card,Amex,Occasionally,Rewards,Very Easy,Concerned,Neutral,Food and Drinks,"৳3,001–৳5,000",Yes,Rarely,Definitely
+R0115,22,Female,Accounting,3rd Year,Mobile Wallet,Upay,Weekly,Speed,Difficult,Not Concerned,Satisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Rarely,Probably Not
+R0116,20,Female,Business Administration,4th Year,Bank Transfer,BEFTN/RTGS,Several Times a Week,Suitable for Large Payments,Easy,Neutral,Neutral,Transport,"৳3,001–৳5,000",Yes,Rarely,Probably
+R0117,23,Female,Business Administration,4th Year,Bank Transfer,Bank App,Occasionally,Security,Very Easy,Neutral,Very Dissatisfied,Other,"৳1,000–৳3,000",Yes,Often,Not Sure
+R0118,21,Male,Economics,2nd Year,Mobile Wallet,Rocket,Daily,Wide Acceptance,Neutral,Neutral,Neutral,Food and Drinks,"Below ৳1,000",Yes,Never,Definitely
+R0119,18,Male,Accounting,1st Year,Debit/Credit Card,Amex,Daily,Convenience,Neutral,Neutral,Very Satisfied,Shopping,"৳3,001–৳5,000",Yes,Never,Not Sure
+R0120,19,Male,Computer Science,1st Year,Bank Transfer,BEFTN/RTGS,Several Times a Week,Suitable for Large Payments,Very Easy,Not Concerned,Satisfied,Shopping,"৳1,000–৳3,000",Yes,Never,Definitely
+R0121,20,Female,English,4th Year,Bank Transfer,BEFTN/RTGS,Monthly,Direct Payment,Neutral,Not Concerned,Dissatisfied,Other,"৳3,001–৳5,000",Yes,Never,Not Sure
+R0122,20,Female,Law,3rd Year,Bank Transfer,BEFTN/RTGS,Monthly,Direct Payment,Easy,Not Concerned,Satisfied,Shopping,"৳5,001–৳10,000",Yes,Rarely,Not Sure
+R0123,20,Male,Computer Science,3rd Year,Cash,Cash,Occasionally,Personal Preference,Easy,Neutral,Very Satisfied,Shopping,"Above ৳10,000",No,Sometimes,Definitely
+R0124,19,Male,Accounting,2nd Year,Mobile Wallet,bKash,Monthly,Cashback/Offers,Easy,Concerned,Satisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Rarely,Not Sure
+R0125,20,Male,Accounting,1st Year,Cash,Cash,Occasionally,Wide Acceptance,Easy,Neutral,Very Satisfied,Tuition/University Fees,"৳1,000–৳3,000",No,Never,Probably Not
+R0126,24,Male,Business Administration,3rd Year,Bank Transfer,Branch Counter,Occasionally,Direct Payment,Easy,Concerned,Satisfied,Transport,"৳3,001–৳5,000",Yes,Never,Not Sure
+R0127,20,Female,English,2nd Year,Mobile Wallet,bKash,Weekly,Convenience,Difficult,Not Concerned,Very Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Never,Definitely
+R0128,19,Female,Electrical Engineering,1st Year,Debit/Credit Card,Mastercard,Monthly,Convenience,Very Easy,Not Concerned,Satisfied,Other,"৳1,000–৳3,000",Yes,Rarely,Probably
+R0129,21,Male,Computer Science,2nd Year,Cash,Cash,Monthly,Wide Acceptance,Very Easy,Neutral,Satisfied,Shopping,"Below ৳1,000",No,Never,Probably Not
+R0130,21,Female,Economics,3rd Year,Bank Transfer,Bank App,Daily,Convenience,Neutral,Neutral,Satisfied,Tuition/University Fees,"Below ৳1,000",Yes,Never,Not Sure
+R0131,20,Female,Pharmacy,1st Year,Internet Banking,Bank Website,Monthly,Convenience,Neutral,Concerned,Neutral,Other,"৳3,001–৳5,000",Yes,Never,Not Sure
+R0132,18,Male,English,1st Year,Mobile Wallet,Rocket,Weekly,Easy Transaction Records,Very Easy,Concerned,Very Satisfied,Utility Bills,"৳3,001–৳5,000",Yes,Rarely,Definitely
+R0133,18,Female,Electrical Engineering,1st Year,Mobile Wallet,Upay,Daily,Wide Acceptance,Easy,Not Concerned,Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Rarely,Probably
+R0134,19,Male,Law,3rd Year,Bank Transfer,Bank App,Weekly,Security,Easy,Not Concerned,Very Satisfied,Shopping,"৳3,001–৳5,000",Yes,Rarely,Definitely
+R0135,18,Female,Accounting,2nd Year,Bank Transfer,BEFTN/RTGS,Daily,Direct Payment,Difficult,Neutral,Dissatisfied,Food and Drinks,"Below ৳1,000",Yes,Never,Not Sure
+R0136,22,Male,English,3rd Year,Mobile Wallet,bKash,Weekly,Speed,Neutral,Very Concerned,Very Satisfied,Other,"৳5,001–৳10,000",Yes,Never,Probably
+R0137,20,Female,English,2nd Year,Cash,Cash,Daily,Personal Preference,Difficult,Concerned,Dissatisfied,Tuition/University Fees,"Below ৳1,000",No,Rarely,Not Sure
+R0138,22,Male,Electrical Engineering,2nd Year,Cash,Cash,Monthly,Wide Acceptance,Easy,Neutral,Very Satisfied,Utility Bills,"৳3,001–৳5,000",No,Never,Definitely
+R0139,21,Female,Accounting,1st Year,Bank Transfer,Bank App,Several Times a Week,Security,Neutral,Neutral,Satisfied,Shopping,"Below ৳1,000",Yes,Rarely,Definitely
+R0140,20,Female,English,2nd Year,Mobile Wallet,Nagad,Several Times a Week,Easy Transaction Records,Neutral,Neutral,Neutral,Shopping,"৳5,001–৳10,000",Yes,Never,Not Sure
+R0141,21,Male,Economics,4th Year,Mobile Wallet,bKash,Occasionally,Cashback/Offers,Easy,Concerned,Very Satisfied,Transport,"Above ৳10,000",Yes,Never,Definitely
+R0142,20,Male,Computer Science,3rd Year,Cash,Cash,Weekly,No Internet Required,Difficult,Neutral,Very Satisfied,Food and Drinks,"৳1,000–৳3,000",No,Rarely,Definitely
+R0143,18,Male,Business Administration,3rd Year,Internet Banking,Bank App,Several Times a Week,Direct Payment,Easy,Very Concerned,Neutral,Utility Bills,"৳1,000–৳3,000",Yes,Never,Probably
+R0144,21,Female,Computer Science,4th Year,Debit/Credit Card,Amex,Daily,Online Payment,Easy,Concerned,Very Satisfied,Tuition/University Fees,"Above ৳10,000",Yes,Often,Definitely
+R0145,19,Female,Pharmacy,1st Year,Mobile Wallet,bKash,Weekly,Cashback/Offers,Very Easy,Neutral,Very Satisfied,Shopping,"Above ৳10,000",Yes,Never,Probably
+R0146,21,Female,Accounting,4th Year,Mobile Wallet,Upay,Monthly,Easy Transaction Records,Very Easy,Concerned,Neutral,Transport,"৳5,001–৳10,000",Yes,Never,Probably
+R0147,21,Female,Business Administration,4th Year,Mobile Wallet,Upay,Daily,Speed,Easy,Very Concerned,Very Satisfied,Shopping,"৳1,000–৳3,000",Yes,Rarely,Probably Not
+R0148,21,Female,Computer Science,3rd Year,Mobile Wallet,Rocket,Occasionally,Easy Transaction Records,Neutral,Neutral,Satisfied,Transport,"৳1,000–৳3,000",Yes,Rarely,Definitely
+R0149,21,Male,Business Administration,4th Year,Internet Banking,Bank Website,Several Times a Week,Direct Payment,Neutral,Concerned,Very Satisfied,Other,"৳5,001–৳10,000",Yes,Never,Probably
+R0150,19,Female,Accounting,1st Year,Mobile Wallet,Upay,Weekly,Convenience,Neutral,Neutral,Satisfied,Shopping,"৳5,001–৳10,000",Yes,Never,Not Sure
+R0151,18,Female,Law,1st Year,Mobile Wallet,Rocket,Daily,Cashback/Offers,Very Easy,Concerned,Neutral,Food and Drinks,"Below ৳1,000",Yes,Never,Probably
+R0152,25,Female,Accounting,4th Year,Mobile Wallet,bKash,Monthly,Cashback/Offers,Neutral,Neutral,Satisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Never,Probably
+R0153,21,Female,Economics,2nd Year,Bank Transfer,Branch Counter,Occasionally,Convenience,Neutral,Concerned,Satisfied,Transport,"৳1,000–৳3,000",Yes,Never,Probably
+R0154,22,Male,Accounting,4th Year,Bank Transfer,Bank App,Several Times a Week,Direct Payment,Neutral,Concerned,Satisfied,Shopping,"৳3,001–৳5,000",Yes,Rarely,Probably
+R0155,19,Female,English,2nd Year,Mobile Wallet,bKash,Monthly,Convenience,Very Easy,Not Concerned,Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Often,Definitely
+R0156,19,Female,Business Administration,2nd Year,Mobile Wallet,Upay,Monthly,Easy Transaction Records,Easy,Concerned,Satisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Never,Not Sure
+R0157,23,Male,Electrical Engineering,4th Year,Mobile Wallet,Nagad,Occasionally,Wide Acceptance,Very Easy,Not Concerned,Dissatisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Never,Not Sure
+R0158,19,Male,Computer Science,2nd Year,Bank Transfer,Branch Counter,Weekly,Suitable for Large Payments,Very Easy,Neutral,Neutral,Tuition/University Fees,"৳3,001–৳5,000",Yes,Never,Not Sure
+R0159,19,Female,Accounting,1st Year,Mobile Wallet,Rocket,Weekly,Wide Acceptance,Easy,Neutral,Neutral,Tuition/University Fees,"Below ৳1,000",Yes,Never,Not Sure
+R0160,21,Female,Electrical Engineering,2nd Year,Internet Banking,Bank Website,Several Times a Week,Security,Easy,Not Concerned,Neutral,Other,"৳1,000–৳3,000",Yes,Often,Definitely
+R0161,18,Male,Economics,1st Year,Cash,Cash,Several Times a Week,No Transaction Fee,Neutral,Neutral,Very Satisfied,Food and Drinks,"৳3,001–৳5,000",No,Never,Probably
+R0162,22,Female,Computer Science,4th Year,Mobile Wallet,Rocket,Several Times a Week,Wide Acceptance,Difficult,Neutral,Neutral,Tuition/University Fees,"৳3,001–৳5,000",Yes,Sometimes,Definitely
+R0163,19,Female,Accounting,4th Year,Debit/Credit Card,Visa,Daily,Online Payment,Easy,Very Concerned,Satisfied,Food and Drinks,"৳5,001–৳10,000",Yes,Rarely,Probably
+R0164,18,Female,Electrical Engineering,1st Year,Mobile Wallet,Nagad,Weekly,Wide Acceptance,Very Easy,Not Concerned,Dissatisfied,Shopping,"৳1,000–৳3,000",Yes,Never,Probably
+R0165,18,Prefer not to say,Computer Science,2nd Year,Mobile Wallet,Rocket,Occasionally,Easy Transaction Records,Easy,Very Concerned,Very Satisfied,Other,"৳3,001–৳5,000",Yes,Never,Definitely
+R0166,21,Male,Business Administration,4th Year,Mobile Wallet,Nagad,Monthly,Convenience,Difficult,Not Concerned,Dissatisfied,Shopping,"Below ৳1,000",Yes,Never,Probably
+R0167,18,Male,Pharmacy,1st Year,Bank Transfer,Bank App,Several Times a Week,Direct Payment,Difficult,Neutral,Very Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Rarely,Probably
+R0168,21,Female,Business Administration,1st Year,Mobile Wallet,bKash,Weekly,Speed,Very Easy,Neutral,Neutral,Shopping,"৳3,001–৳5,000",Yes,Never,Definitely
+R0169,18,Male,Business Administration,1st Year,Cash,Cash,Occasionally,Wide Acceptance,Very Easy,Neutral,Dissatisfied,Food and Drinks,"৳5,001–৳10,000",No,Sometimes,Definitely
+R0170,22,Female,Computer Science,4th Year,Cash,Cash,Several Times a Week,No Transaction Fee,Easy,Neutral,Satisfied,Tuition/University Fees,"৳1,000–৳3,000",No,Rarely,Definitely
+R0171,21,Female,Accounting,2nd Year,Internet Banking,Bank App,Weekly,Suitable for Large Payments,Neutral,Neutral,Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Never,Definitely
+R0172,21,Male,Accounting,1st Year,Internet Banking,Bank Website,Weekly,Direct Payment,Neutral,Concerned,Very Satisfied,Tuition/University Fees,"Below ৳1,000",Yes,Never,Probably
+R0173,20,Male,Economics,1st Year,Mobile Wallet,Nagad,Occasionally,Convenience,Very Easy,Neutral,Satisfied,Food and Drinks,"Below ৳1,000",Yes,Never,Definitely
+R0174,20,Female,Pharmacy,1st Year,Cash,Cash,Monthly,No Transaction Fee,Easy,Concerned,Satisfied,Other,"Below ৳1,000",No,Never,Probably Not
+R0175,23,Male,Pharmacy,3rd Year,Debit/Credit Card,Visa,Monthly,Convenience,Very Easy,Very Concerned,Very Dissatisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Never,Probably
+R0176,18,Female,Business Administration,1st Year,Mobile Wallet,Upay,Occasionally,Cashback/Offers,Very Difficult,Concerned,Satisfied,Transport,"Below ৳1,000",Yes,Sometimes,Probably
+R0177,20,Prefer not to say,Electrical Engineering,3rd Year,Bank Transfer,Bank App,Several Times a Week,Security,Very Easy,Concerned,Very Satisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Sometimes,Not Sure
+R0178,21,Female,Business Administration,4th Year,Mobile Wallet,bKash,Daily,Wide Acceptance,Easy,Not Concerned,Satisfied,Shopping,"৳1,000–৳3,000",Yes,Never,Probably
+R0179,21,Female,Electrical Engineering,3rd Year,Mobile Wallet,Nagad,Occasionally,Cashback/Offers,Difficult,Concerned,Very Satisfied,Shopping,"Below ৳1,000",Yes,Sometimes,Definitely
+R0180,18,Male,Accounting,1st Year,Debit/Credit Card,Amex,Weekly,Online Payment,Easy,Very Concerned,Neutral,Shopping,"৳1,000–৳3,000",Yes,Never,Definitely
+R0181,20,Male,English,1st Year,Debit/Credit Card,Amex,Monthly,Rewards,Very Easy,Not Concerned,Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Never,Probably
+R0182,19,Male,English,2nd Year,Mobile Wallet,bKash,Several Times a Week,Speed,Very Easy,Neutral,Neutral,Shopping,"৳1,000–৳3,000",Yes,Never,Probably
+R0183,19,Male,Electrical Engineering,2nd Year,Bank Transfer,Bank App,Monthly,Convenience,Difficult,Very Concerned,Satisfied,Food and Drinks,"৳5,001–৳10,000",Yes,Never,Not Sure
+R0184,20,Female,Pharmacy,1st Year,Mobile Wallet,Upay,Occasionally,Convenience,Easy,Concerned,Satisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Sometimes,Definitely
+R0185,18,Female,Accounting,1st Year,Bank Transfer,Branch Counter,Monthly,Security,Difficult,Not Concerned,Dissatisfied,Utility Bills,"Below ৳1,000",Yes,Sometimes,Definitely
+R0186,21,Male,Economics,4th Year,Mobile Wallet,Nagad,Weekly,Easy Transaction Records,Neutral,Concerned,Satisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Often,Not Sure
+R0187,19,Female,English,3rd Year,Mobile Wallet,bKash,Several Times a Week,Cashback/Offers,Very Easy,Neutral,Very Satisfied,Utility Bills,"৳5,001–৳10,000",Yes,Rarely,Probably
+R0188,21,Male,Business Administration,3rd Year,Cash,Cash,Monthly,Wide Acceptance,Easy,Not Concerned,Very Satisfied,Food and Drinks,"৳1,000–৳3,000",No,Never,Not Sure
+R0189,21,Male,English,2nd Year,Internet Banking,Bank Website,Daily,Convenience,Easy,Not Concerned,Neutral,Transport,"৳1,000–৳3,000",Yes,Sometimes,Probably
+R0190,20,Male,Accounting,1st Year,Mobile Wallet,Upay,Weekly,Easy Transaction Records,Easy,Not Concerned,Very Satisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Rarely,Definitely
+R0191,22,Female,Business Administration,3rd Year,Mobile Wallet,Nagad,Weekly,Wide Acceptance,Easy,Very Concerned,Very Satisfied,Other,"Below ৳1,000",Yes,Rarely,Probably
+R0192,20,Male,Economics,2nd Year,Mobile Wallet,bKash,Daily,Speed,Difficult,Very Concerned,Very Satisfied,Other,"৳3,001–৳5,000",Yes,Never,Definitely
+R0193,19,Male,Computer Science,2nd Year,Bank Transfer,Bank App,Several Times a Week,Direct Payment,Easy,Not Concerned,Dissatisfied,Food and Drinks,"Above ৳10,000",Yes,Never,Probably Not
+R0194,22,Male,Economics,4th Year,Debit/Credit Card,Mastercard,Monthly,Security,Difficult,Not Concerned,Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Rarely,Definitely
+R0195,20,Female,English,4th Year,Mobile Wallet,Upay,Monthly,Convenience,Easy,Concerned,Very Satisfied,Shopping,"৳1,000–৳3,000",Yes,Sometimes,Not Sure
+R0196,22,Male,Computer Science,4th Year,Internet Banking,Bank App,Weekly,Security,Neutral,Concerned,Very Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Rarely,Definitely
+R0197,23,Male,Law,4th Year,Debit/Credit Card,Amex,Monthly,Convenience,Easy,Very Concerned,Neutral,Tuition/University Fees,"৳1,000–৳3,000",Yes,Never,Definitely
+R0198,19,Female,Business Administration,3rd Year,Internet Banking,Bank Website,Several Times a Week,Convenience,Easy,Neutral,Satisfied,Shopping,"৳3,001–৳5,000",Yes,Never,Probably
+R0199,21,Female,Accounting,1st Year,Internet Banking,Bank Website,Daily,Convenience,Easy,Neutral,Satisfied,Shopping,"Below ৳1,000",Yes,Never,Probably
+R0200,19,Female,Computer Science,4th Year,Debit/Credit Card,Mastercard,Several Times a Week,Online Payment,Very Easy,Not Concerned,Very Satisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Sometimes,Probably Not
+R0201,20,Male,Electrical Engineering,3rd Year,Mobile Wallet,Nagad,Daily,Wide Acceptance,Easy,Neutral,Very Satisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Often,Probably
+R0202,18,Female,English,1st Year,Debit/Credit Card,Mastercard,Weekly,Online Payment,Difficult,Neutral,Satisfied,Tuition/University Fees,"Below ৳1,000",Yes,Rarely,Definitely
+R0203,21,Male,Accounting,4th Year,Mobile Wallet,Upay,Several Times a Week,Cashback/Offers,Neutral,Neutral,Dissatisfied,Utility Bills,"৳5,001–৳10,000",Yes,Rarely,Not Sure
+R0204,21,Male,Electrical Engineering,4th Year,Bank Transfer,BEFTN/RTGS,Occasionally,Convenience,Very Easy,Neutral,Very Satisfied,Other,"৳1,000–৳3,000",Yes,Never,Not Sure
+R0205,22,Male,Electrical Engineering,2nd Year,Mobile Wallet,bKash,Daily,Wide Acceptance,Very Easy,Neutral,Satisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Rarely,Probably
+R0206,19,Female,Electrical Engineering,2nd Year,Mobile Wallet,Nagad,Daily,Convenience,Very Easy,Neutral,Satisfied,Shopping,"৳1,000–৳3,000",Yes,Rarely,Definitely
+R0207,19,Male,Business Administration,2nd Year,Mobile Wallet,Upay,Occasionally,Speed,Neutral,Not Concerned,Satisfied,Shopping,"Above ৳10,000",Yes,Never,Definitely
+R0208,19,Female,Accounting,2nd Year,Mobile Wallet,bKash,Several Times a Week,Wide Acceptance,Very Easy,Not Concerned,Satisfied,Shopping,"৳5,001–৳10,000",Yes,Sometimes,Not Sure
+R0209,18,Male,Law,1st Year,Internet Banking,Bank App,Daily,Direct Payment,Very Easy,Neutral,Satisfied,Shopping,"৳1,000–৳3,000",Yes,Never,Definitely
+R0210,18,Female,Law,1st Year,Mobile Wallet,Rocket,Daily,Easy Transaction Records,Very Easy,Neutral,Neutral,Tuition/University Fees,"Below ৳1,000",Yes,Never,Definitely
+R0211,20,Male,Accounting,4th Year,Mobile Wallet,Upay,Monthly,Speed,Very Easy,Not Concerned,Neutral,Tuition/University Fees,"৳3,001–৳5,000",Yes,Never,Definitely
+R0212,21,Female,Economics,3rd Year,Mobile Wallet,bKash,Several Times a Week,Speed,Very Easy,Very Concerned,Satisfied,Shopping,"৳3,001–৳5,000",Yes,Never,Probably Not
+R0213,22,Female,Accounting,4th Year,Debit/Credit Card,Mastercard,Daily,Rewards,Very Easy,Neutral,Dissatisfied,Food and Drinks,"৳5,001–৳10,000",Yes,Rarely,Definitely
+R0214,22,Male,Computer Science,3rd Year,Internet Banking,Bank App,Monthly,Direct Payment,Easy,Not Concerned,Very Satisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Never,Definitely
+R0215,22,Female,Business Administration,2nd Year,Mobile Wallet,Nagad,Monthly,Easy Transaction Records,Neutral,Neutral,Very Satisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Often,Probably
+R0216,20,Male,Accounting,4th Year,Mobile Wallet,bKash,Weekly,Cashback/Offers,Neutral,Neutral,Very Satisfied,Shopping,"৳5,001–৳10,000",Yes,Rarely,Definitely
+R0217,21,Male,Accounting,1st Year,Mobile Wallet,Upay,Daily,Speed,Easy,Neutral,Very Satisfied,Shopping,"Below ৳1,000",Yes,Never,Definitely
+R0218,23,Female,Law,4th Year,Internet Banking,Bank Website,Several Times a Week,Convenience,Very Easy,Concerned,Neutral,Shopping,"Below ৳1,000",Yes,Sometimes,Probably Not
+R0219,22,Male,Economics,2nd Year,Mobile Wallet,Nagad,Monthly,Speed,Difficult,Concerned,Dissatisfied,Other,"Above ৳10,000",Yes,Sometimes,Probably
+R0220,20,Male,Business Administration,2nd Year,Mobile Wallet,Nagad,Monthly,Convenience,Easy,Neutral,Satisfied,Tuition/University Fees,"৳5,001–৳10,000",Yes,Never,Definitely
+R0221,22,Female,Computer Science,3rd Year,Mobile Wallet,Nagad,Weekly,Wide Acceptance,Very Easy,Neutral,Dissatisfied,Transport,"Below ৳1,000",Yes,Rarely,Not Sure
+R0222,21,Male,Computer Science,2nd Year,Debit/Credit Card,Visa,Several Times a Week,Rewards,Easy,Neutral,Neutral,Food and Drinks,"৳3,001–৳5,000",Yes,Rarely,Definitely
+R0223,22,Female,Economics,2nd Year,Mobile Wallet,Nagad,Several Times a Week,Easy Transaction Records,Very Difficult,Concerned,Very Satisfied,Transport,"৳1,000–৳3,000",Yes,Rarely,Definitely
+R0224,19,Male,Economics,2nd Year,Cash,Cash,Monthly,No Internet Required,Difficult,Not Concerned,Very Satisfied,Transport,"Below ৳1,000",No,Never,Probably
+R0225,18,Female,Computer Science,1st Year,Debit/Credit Card,Mastercard,Monthly,Online Payment,Easy,Concerned,Very Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Sometimes,Probably
+R0226,21,Female,Accounting,3rd Year,Cash,Cash,Monthly,Personal Preference,Very Easy,Very Concerned,Neutral,Other,"৳1,000–৳3,000",No,Never,Probably Not
+R0227,23,Male,Economics,3rd Year,Mobile Wallet,bKash,Weekly,Convenience,Difficult,Neutral,Satisfied,Other,"Above ৳10,000",Yes,Rarely,Probably
+R0228,22,Female,Pharmacy,2nd Year,Debit/Credit Card,Mastercard,Occasionally,Online Payment,Easy,Neutral,Satisfied,Utility Bills,"Below ৳1,000",Yes,Rarely,Definitely
+R0229,18,Prefer not to say,Economics,2nd Year,Internet Banking,Bank App,Monthly,Direct Payment,Neutral,Neutral,Very Satisfied,Shopping,"৳1,000–৳3,000",Yes,Never,Probably
+R0230,20,Male,Law,1st Year,Cash,Cash,Occasionally,No Transaction Fee,Neutral,Concerned,Satisfied,Food and Drinks,"Below ৳1,000",No,Never,Probably
+R0231,20,Female,Business Administration,2nd Year,Mobile Wallet,Upay,Daily,Wide Acceptance,Easy,Neutral,Satisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Rarely,Probably
+R0232,21,Male,Accounting,3rd Year,Mobile Wallet,Upay,Several Times a Week,Speed,Difficult,Not Concerned,Very Satisfied,Shopping,"Below ৳1,000",Yes,Often,Not Sure
+R0233,21,Female,Law,2nd Year,Bank Transfer,BEFTN/RTGS,Monthly,Suitable for Large Payments,Neutral,Very Concerned,Satisfied,Food and Drinks,"Below ৳1,000",Yes,Never,Not Sure
+R0234,21,Male,Economics,1st Year,Mobile Wallet,Rocket,Monthly,Wide Acceptance,Very Difficult,Concerned,Neutral,Tuition/University Fees,"৳5,001–৳10,000",Yes,Never,Probably
+R0235,20,Male,Computer Science,1st Year,Mobile Wallet,Nagad,Weekly,Wide Acceptance,Very Easy,Concerned,Very Dissatisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Never,Probably
+R0236,19,Male,Computer Science,2nd Year,Mobile Wallet,bKash,Daily,Speed,Neutral,Very Concerned,Very Satisfied,Tuition/University Fees,"৳5,001–৳10,000",Yes,Rarely,Probably
+R0237,19,Female,Accounting,2nd Year,Mobile Wallet,bKash,Occasionally,Wide Acceptance,Very Easy,Neutral,Satisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Never,Probably
+R0238,21,Female,English,2nd Year,Debit/Credit Card,Mastercard,Weekly,Convenience,Neutral,Neutral,Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Never,Not Sure
+R0239,21,Male,Computer Science,3rd Year,Mobile Wallet,bKash,Several Times a Week,Cashback/Offers,Easy,Neutral,Neutral,Food and Drinks,"৳1,000–৳3,000",Yes,Often,Definitely
+R0240,21,Female,Computer Science,2nd Year,Mobile Wallet,Rocket,Daily,Speed,Easy,Neutral,Very Satisfied,Tuition/University Fees,"Above ৳10,000",Yes,Never,Probably
+R0241,22,Male,Electrical Engineering,2nd Year,Mobile Wallet,bKash,Weekly,Cashback/Offers,Very Easy,Neutral,Satisfied,Food and Drinks,"Above ৳10,000",Yes,Rarely,Probably
+R0242,20,Male,Pharmacy,2nd Year,Cash,Cash,Several Times a Week,Personal Preference,Easy,Neutral,Satisfied,Other,"Below ৳1,000",No,Rarely,Probably
+R0243,22,Male,Pharmacy,3rd Year,Mobile Wallet,Upay,Monthly,Cashback/Offers,Very Easy,Very Concerned,Very Satisfied,Other,"৳5,001–৳10,000",Yes,Sometimes,Definitely
+R0244,21,Male,Computer Science,1st Year,Mobile Wallet,Upay,Several Times a Week,Convenience,Difficult,Neutral,Very Dissatisfied,Shopping,"৳1,000–৳3,000",Yes,Sometimes,Probably Not
+R0245,23,Male,Business Administration,3rd Year,Cash,Cash,Several Times a Week,Wide Acceptance,Easy,Not Concerned,Satisfied,Food and Drinks,"৳1,000–৳3,000",No,Never,Not Sure
+R0246,21,Female,Business Administration,4th Year,Debit/Credit Card,Visa,Weekly,Rewards,Very Easy,Concerned,Satisfied,Shopping,"৳3,001–৳5,000",Yes,Often,Probably
+R0247,18,Male,Computer Science,2nd Year,Mobile Wallet,Nagad,Weekly,Easy Transaction Records,Easy,Concerned,Satisfied,Transport,"৳1,000–৳3,000",Yes,Never,Definitely
+R0248,18,Female,Business Administration,1st Year,Mobile Wallet,Rocket,Weekly,Cashback/Offers,Very Easy,Very Concerned,Very Satisfied,Shopping,"Below ৳1,000",Yes,Never,Definitely
+R0249,19,Male,Business Administration,3rd Year,Internet Banking,Bank App,Weekly,Convenience,Easy,Concerned,Satisfied,Transport,"Below ৳1,000",Yes,Rarely,Not Sure
+R0250,22,Male,Accounting,3rd Year,Mobile Wallet,Rocket,Monthly,Cashback/Offers,Easy,Concerned,Satisfied,Tuition/University Fees,"Below ৳1,000",Yes,Sometimes,Definitely
+R0251,19,Female,Pharmacy,3rd Year,Cash,Cash,Several Times a Week,Personal Preference,Very Easy,Concerned,Neutral,Shopping,"Below ৳1,000",No,Often,Definitely
+R0252,20,Female,Business Administration,1st Year,Bank Transfer,Branch Counter,Several Times a Week,Security,Easy,Concerned,Satisfied,Shopping,"৳3,001–৳5,000",Yes,Never,Probably
+R0253,20,Male,Business Administration,3rd Year,Cash,Cash,Occasionally,Personal Preference,Very Easy,Very Concerned,Satisfied,Tuition/University Fees,"Below ৳1,000",No,Sometimes,Not Sure
+R0254,21,Male,Law,2nd Year,Mobile Wallet,Nagad,Monthly,Speed,Easy,Not Concerned,Neutral,Shopping,"৳3,001–৳5,000",Yes,Never,Not Sure
+R0255,20,Female,Economics,1st Year,Mobile Wallet,Nagad,Several Times a Week,Convenience,Easy,Neutral,Neutral,Food and Drinks,"Below ৳1,000",Yes,Sometimes,Not Sure
+R0256,21,Female,English,3rd Year,Mobile Wallet,bKash,Weekly,Cashback/Offers,Very Easy,Neutral,Neutral,Utility Bills,"৳1,000–৳3,000",Yes,Rarely,Probably
+R0257,21,Male,Computer Science,2nd Year,Debit/Credit Card,Mastercard,Several Times a Week,Rewards,Very Easy,Neutral,Very Satisfied,Transport,"৳1,000–৳3,000",Yes,Rarely,Probably
+R0258,20,Male,Pharmacy,4th Year,Internet Banking,Bank App,Monthly,Security,Neutral,Neutral,Satisfied,Shopping,"৳5,001–৳10,000",Yes,Never,Probably
+R0259,18,Female,Pharmacy,2nd Year,Mobile Wallet,Upay,Daily,Speed,Very Difficult,Concerned,Very Satisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Never,Probably
+R0260,19,Female,Economics,2nd Year,Mobile Wallet,Rocket,Monthly,Speed,Very Easy,Neutral,Satisfied,Food and Drinks,"Above ৳10,000",Yes,Never,Definitely
+R0261,20,Male,Pharmacy,1st Year,Debit/Credit Card,Mastercard,Several Times a Week,Rewards,Neutral,Neutral,Very Satisfied,Other,"৳5,001–৳10,000",Yes,Often,Not Sure
+R0262,18,Male,Computer Science,2nd Year,Debit/Credit Card,Amex,Several Times a Week,Online Payment,Easy,Concerned,Satisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Never,Probably
+R0263,21,Male,Computer Science,2nd Year,Cash,Cash,Weekly,No Transaction Fee,Easy,Neutral,Satisfied,Tuition/University Fees,"৳3,001–৳5,000",No,Never,Definitely
+R0264,20,Male,Electrical Engineering,1st Year,Mobile Wallet,Rocket,Monthly,Wide Acceptance,Neutral,Very Concerned,Satisfied,Shopping,"৳1,000–৳3,000",Yes,Never,Not Sure
+R0265,22,Male,English,4th Year,Cash,Cash,Weekly,No Internet Required,Very Easy,Neutral,Very Satisfied,Shopping,"৳1,000–৳3,000",No,Rarely,Probably
+R0266,22,Male,Accounting,4th Year,Cash,Cash,Weekly,No Transaction Fee,Very Easy,Concerned,Satisfied,Food and Drinks,"Below ৳1,000",No,Sometimes,Probably
+R0267,22,Female,Computer Science,4th Year,Debit/Credit Card,Mastercard,Monthly,Convenience,Very Easy,Neutral,Neutral,Tuition/University Fees,"Below ৳1,000",Yes,Rarely,Definitely
+R0268,20,Female,Business Administration,2nd Year,Mobile Wallet,Upay,Monthly,Easy Transaction Records,Neutral,Concerned,Very Satisfied,Utility Bills,"৳1,000–৳3,000",Yes,Never,Probably
+R0269,18,Female,Law,2nd Year,Bank Transfer,Branch Counter,Weekly,Direct Payment,Very Easy,Neutral,Satisfied,Shopping,"৳5,001–৳10,000",Yes,Never,Probably
+R0270,22,Male,Economics,3rd Year,Bank Transfer,Branch Counter,Monthly,Suitable for Large Payments,Neutral,Concerned,Satisfied,Other,"৳1,000–৳3,000",Yes,Sometimes,Definitely
+R0271,22,Female,Business Administration,4th Year,Internet Banking,Bank Website,Monthly,Convenience,Easy,Neutral,Very Satisfied,Shopping,"৳5,001–৳10,000",Yes,Sometimes,Definitely
+R0272,22,Male,Pharmacy,3rd Year,Bank Transfer,Bank App,Monthly,Direct Payment,Easy,Concerned,Satisfied,Shopping,"Below ৳1,000",Yes,Rarely,Not Sure
+R0273,18,Female,Pharmacy,1st Year,Bank Transfer,BEFTN/RTGS,Several Times a Week,Convenience,Very Easy,Neutral,Very Satisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Never,Probably
+R0274,20,Male,English,4th Year,Bank Transfer,Bank App,Occasionally,Suitable for Large Payments,Easy,Neutral,Neutral,Transport,"৳3,001–৳5,000",Yes,Sometimes,Probably
+R0275,22,Female,Computer Science,2nd Year,Mobile Wallet,Nagad,Monthly,Convenience,Easy,Concerned,Very Satisfied,Shopping,"৳3,001–৳5,000",Yes,Never,Probably
+R0276,18,Female,Economics,1st Year,Internet Banking,Bank Website,Daily,Security,Neutral,Very Concerned,Satisfied,Other,"৳1,000–৳3,000",Yes,Never,Not Sure
+R0277,18,Female,Business Administration,1st Year,Debit/Credit Card,Amex,Monthly,Convenience,Easy,Concerned,Satisfied,Transport,"৳3,001–৳5,000",Yes,Rarely,Probably
+R0278,22,Female,Business Administration,4th Year,Debit/Credit Card,Mastercard,Monthly,Rewards,Easy,Neutral,Satisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Rarely,Probably Not
+R0279,20,Female,Accounting,2nd Year,Debit/Credit Card,Amex,Monthly,Convenience,Very Easy,Neutral,Very Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Never,Definitely
+R0280,21,Female,Computer Science,3rd Year,Mobile Wallet,Upay,Several Times a Week,Cashback/Offers,Easy,Concerned,Dissatisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Never,Probably
+R0281,20,Prefer not to say,Electrical Engineering,2nd Year,Debit/Credit Card,Visa,Several Times a Week,Rewards,Easy,Neutral,Very Satisfied,Shopping,"৳1,000–৳3,000",Yes,Rarely,Not Sure
+R0282,18,Female,Business Administration,1st Year,Mobile Wallet,bKash,Monthly,Easy Transaction Records,Difficult,Concerned,Satisfied,Shopping,"৳3,001–৳5,000",Yes,Sometimes,Probably
+R0283,21,Male,Business Administration,3rd Year,Mobile Wallet,Nagad,Weekly,Easy Transaction Records,Neutral,Not Concerned,Satisfied,Food and Drinks,"Above ৳10,000",Yes,Rarely,Probably
+R0284,20,Female,English,2nd Year,Bank Transfer,Bank App,Weekly,Suitable for Large Payments,Very Difficult,Very Concerned,Satisfied,Utility Bills,"৳1,000–৳3,000",Yes,Never,Definitely
+R0285,20,Female,Law,1st Year,Bank Transfer,BEFTN/RTGS,Occasionally,Suitable for Large Payments,Easy,Neutral,Neutral,Tuition/University Fees,"৳1,000–৳3,000",Yes,Rarely,Not Sure
+R0286,21,Male,Law,3rd Year,Bank Transfer,Branch Counter,Weekly,Direct Payment,Very Easy,Neutral,Very Satisfied,Transport,"৳1,000–৳3,000",Yes,Sometimes,Definitely
+R0287,22,Female,Electrical Engineering,3rd Year,Internet Banking,Bank Website,Several Times a Week,Convenience,Easy,Concerned,Very Satisfied,Food and Drinks,"Below ৳1,000",Yes,Often,Not Sure
+R0288,20,Female,Pharmacy,1st Year,Mobile Wallet,Nagad,Several Times a Week,Wide Acceptance,Easy,Neutral,Dissatisfied,Food and Drinks,"Below ৳1,000",Yes,Rarely,Definitely
+R0289,18,Female,Economics,1st Year,Debit/Credit Card,Mastercard,Occasionally,Security,Very Easy,Neutral,Very Satisfied,Tuition/University Fees,"Below ৳1,000",Yes,Sometimes,Definitely
+R0290,22,Male,Electrical Engineering,4th Year,Mobile Wallet,Nagad,Daily,Wide Acceptance,Easy,Not Concerned,Neutral,Food and Drinks,"৳3,001–৳5,000",Yes,Never,Definitely
+R0291,22,Male,Computer Science,3rd Year,Cash,Cash,Occasionally,No Internet Required,Very Easy,Neutral,Satisfied,Utility Bills,"৳1,000–৳3,000",No,Never,Definitely
+R0292,18,Female,Computer Science,1st Year,Debit/Credit Card,Amex,Several Times a Week,Security,Difficult,Neutral,Neutral,Shopping,"৳1,000–৳3,000",Yes,Sometimes,Not Sure
+R0293,24,Female,Law,4th Year,Bank Transfer,Branch Counter,Monthly,Direct Payment,Very Easy,Neutral,Very Satisfied,Other,"৳5,001–৳10,000",Yes,Never,Definitely
+R0294,19,Female,Computer Science,2nd Year,Mobile Wallet,Nagad,Weekly,Easy Transaction Records,Difficult,Very Concerned,Neutral,Transport,"৳1,000–৳3,000",Yes,Never,Probably
+R0295,20,Female,Electrical Engineering,4th Year,Bank Transfer,BEFTN/RTGS,Weekly,Security,Easy,Concerned,Neutral,Tuition/University Fees,"৳5,001–৳10,000",Yes,Rarely,Probably Not
+R0296,20,Female,Computer Science,4th Year,Bank Transfer,Branch Counter,Daily,Direct Payment,Easy,Concerned,Satisfied,Shopping,"৳1,000–৳3,000",Yes,Never,Probably
+R0297,18,Male,Business Administration,1st Year,Cash,Cash,Weekly,No Internet Required,Easy,Neutral,Very Satisfied,Shopping,"৳1,000–৳3,000",No,Sometimes,Probably
+R0298,19,Female,Business Administration,2nd Year,Mobile Wallet,bKash,Monthly,Speed,Very Easy,Not Concerned,Very Satisfied,Other,"৳1,000–৳3,000",Yes,Often,Probably
+R0299,20,Male,Computer Science,3rd Year,Mobile Wallet,bKash,Several Times a Week,Easy Transaction Records,Easy,Concerned,Very Satisfied,Shopping,"৳5,001–৳10,000",Yes,Rarely,Definitely
+R0300,19,Female,English,4th Year,Debit/Credit Card,Amex,Several Times a Week,Convenience,Easy,Neutral,Very Satisfied,Transport,"৳1,000–৳3,000",Yes,Often,Probably
+R0301,21,Male,Electrical Engineering,3rd Year,Mobile Wallet,bKash,Monthly,Easy Transaction Records,Very Easy,Concerned,Dissatisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Rarely,Probably
+R0302,22,Male,Accounting,3rd Year,Debit/Credit Card,Mastercard,Several Times a Week,Convenience,Neutral,Neutral,Satisfied,Shopping,"Below ৳1,000",Yes,Rarely,Definitely
+R0303,21,Female,Business Administration,4th Year,Internet Banking,Bank Website,Monthly,Convenience,Difficult,Neutral,Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Sometimes,Definitely
+R0304,20,Male,Economics,1st Year,Bank Transfer,Bank App,Weekly,Convenience,Easy,Neutral,Satisfied,Tuition/University Fees,"Above ৳10,000",Yes,Often,Definitely
+R0305,20,Male,Accounting,3rd Year,Cash,Cash,Weekly,No Transaction Fee,Neutral,Not Concerned,Very Satisfied,Food and Drinks,"Above ৳10,000",No,Sometimes,Probably
+R0306,20,Male,Accounting,3rd Year,Mobile Wallet,Upay,Daily,Speed,Very Easy,Very Concerned,Neutral,Tuition/University Fees,"৳1,000–৳3,000",Yes,Rarely,Probably
+R0307,22,Female,Economics,2nd Year,Debit/Credit Card,Amex,Weekly,Convenience,Easy,Neutral,Satisfied,Tuition/University Fees,"Above ৳10,000",Yes,Sometimes,Probably
+R0308,22,Female,Computer Science,3rd Year,Debit/Credit Card,Mastercard,Several Times a Week,Convenience,Difficult,Not Concerned,Satisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Often,Definitely
+R0309,21,Male,Computer Science,2nd Year,Bank Transfer,Branch Counter,Daily,Convenience,Easy,Concerned,Satisfied,Food and Drinks,"Above ৳10,000",Yes,Rarely,Probably
+R0310,22,Female,Business Administration,1st Year,Mobile Wallet,Rocket,Weekly,Speed,Easy,Not Concerned,Neutral,Shopping,"৳5,001–৳10,000",Yes,Never,Definitely
+R0311,20,Male,Accounting,2nd Year,Mobile Wallet,Rocket,Daily,Easy Transaction Records,Very Easy,Concerned,Satisfied,Shopping,"Above ৳10,000",Yes,Rarely,Not Sure
+R0312,19,Male,Electrical Engineering,1st Year,Bank Transfer,Branch Counter,Several Times a Week,Suitable for Large Payments,Neutral,Neutral,Satisfied,Transport,"৳3,001–৳5,000",Yes,Never,Definitely
+R0313,21,Female,Computer Science,3rd Year,Mobile Wallet,Rocket,Daily,Wide Acceptance,Easy,Neutral,Satisfied,Shopping,"Above ৳10,000",Yes,Never,Probably
+R0314,24,Male,Law,4th Year,Bank Transfer,Branch Counter,Monthly,Convenience,Very Easy,Neutral,Very Satisfied,Transport,"৳1,000–৳3,000",Yes,Rarely,Not Sure
+R0315,20,Male,Electrical Engineering,1st Year,Bank Transfer,Bank App,Daily,Suitable for Large Payments,Easy,Neutral,Dissatisfied,Utility Bills,"৳5,001–৳10,000",Yes,Never,Probably
+R0316,21,Female,Accounting,4th Year,Internet Banking,Bank Website,Monthly,Suitable for Large Payments,Difficult,Very Concerned,Neutral,Food and Drinks,"৳3,001–৳5,000",Yes,Sometimes,Probably Not
+R0317,18,Female,Computer Science,1st Year,Internet Banking,Bank App,Weekly,Direct Payment,Very Easy,Concerned,Neutral,Transport,"৳5,001–৳10,000",Yes,Often,Not Sure
+R0318,20,Female,Economics,1st Year,Bank Transfer,Bank App,Weekly,Direct Payment,Very Easy,Neutral,Very Satisfied,Shopping,"৳3,001–৳5,000",Yes,Never,Probably
+R0319,21,Female,Business Administration,2nd Year,Cash,Cash,Monthly,Personal Preference,Very Easy,Concerned,Satisfied,Transport,"৳1,000–৳3,000",No,Never,Definitely
+R0320,21,Male,Business Administration,2nd Year,Bank Transfer,Bank App,Daily,Convenience,Easy,Neutral,Very Satisfied,Tuition/University Fees,"৳5,001–৳10,000",Yes,Never,Probably
+R0321,23,Male,Electrical Engineering,4th Year,Bank Transfer,Bank App,Several Times a Week,Security,Neutral,Neutral,Very Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Never,Definitely
+R0322,21,Female,Electrical Engineering,3rd Year,Mobile Wallet,bKash,Several Times a Week,Convenience,Neutral,Not Concerned,Very Satisfied,Tuition/University Fees,"Below ৳1,000",Yes,Rarely,Not Sure
+R0323,20,Male,Computer Science,1st Year,Cash,Cash,Weekly,No Internet Required,Very Easy,Neutral,Satisfied,Tuition/University Fees,"Above ৳10,000",No,Often,Not Sure
+R0324,20,Female,English,1st Year,Mobile Wallet,Nagad,Monthly,Wide Acceptance,Difficult,Neutral,Neutral,Food and Drinks,"Above ৳10,000",Yes,Never,Definitely
+R0325,20,Female,Computer Science,3rd Year,Mobile Wallet,Upay,Monthly,Wide Acceptance,Easy,Not Concerned,Satisfied,Food and Drinks,"Below ৳1,000",Yes,Never,Probably
+R0326,18,Female,Electrical Engineering,2nd Year,Debit/Credit Card,Mastercard,Several Times a Week,Convenience,Difficult,Concerned,Satisfied,Food and Drinks,"Below ৳1,000",Yes,Never,Definitely
+R0327,21,Female,Accounting,3rd Year,Debit/Credit Card,Visa,Weekly,Online Payment,Difficult,Not Concerned,Satisfied,Other,"Below ৳1,000",Yes,Rarely,Probably
+R0328,18,Male,Computer Science,1st Year,Mobile Wallet,Upay,Monthly,Wide Acceptance,Easy,Concerned,Dissatisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Never,Not Sure
+R0329,19,Male,Law,3rd Year,Internet Banking,Bank App,Weekly,Direct Payment,Easy,Neutral,Very Satisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Sometimes,Not Sure
+R0330,21,Female,Electrical Engineering,2nd Year,Cash,Cash,Monthly,Personal Preference,Very Easy,Neutral,Satisfied,Tuition/University Fees,"৳1,000–৳3,000",No,Rarely,Definitely
+R0331,20,Male,Accounting,1st Year,Mobile Wallet,bKash,Several Times a Week,Speed,Difficult,Neutral,Neutral,Shopping,"Below ৳1,000",Yes,Never,Definitely
+R0332,22,Male,Law,2nd Year,Cash,Cash,Weekly,Wide Acceptance,Neutral,Neutral,Satisfied,Shopping,"৳1,000–৳3,000",No,Never,Probably
+R0333,21,Male,Computer Science,3rd Year,Mobile Wallet,Upay,Several Times a Week,Easy Transaction Records,Very Easy,Concerned,Satisfied,Shopping,"Above ৳10,000",Yes,Never,Probably
+R0334,21,Male,English,3rd Year,Cash,Cash,Weekly,Personal Preference,Neutral,Very Concerned,Very Satisfied,Food and Drinks,"৳1,000–৳3,000",No,Sometimes,Definitely
+R0335,18,Prefer not to say,English,2nd Year,Mobile Wallet,Rocket,Several Times a Week,Speed,Easy,Neutral,Satisfied,Food and Drinks,"৳5,001–৳10,000",Yes,Rarely,Definitely
+R0336,22,Female,Computer Science,2nd Year,Mobile Wallet,Nagad,Several Times a Week,Wide Acceptance,Neutral,Very Concerned,Neutral,Transport,"৳3,001–৳5,000",Yes,Often,Probably
+R0337,21,Male,Electrical Engineering,2nd Year,Mobile Wallet,bKash,Weekly,Speed,Easy,Concerned,Very Satisfied,Food and Drinks,"Above ৳10,000",Yes,Rarely,Not Sure
+R0338,21,Male,Computer Science,2nd Year,Bank Transfer,Bank App,Occasionally,Suitable for Large Payments,Very Easy,Concerned,Very Satisfied,Shopping,"Below ৳1,000",Yes,Never,Probably
+R0339,22,Male,Pharmacy,4th Year,Bank Transfer,Branch Counter,Occasionally,Security,Easy,Not Concerned,Neutral,Food and Drinks,"Below ৳1,000",Yes,Never,Definitely
+R0340,21,Female,Pharmacy,3rd Year,Mobile Wallet,Upay,Several Times a Week,Easy Transaction Records,Neutral,Concerned,Neutral,Shopping,"৳5,001–৳10,000",Yes,Never,Not Sure
+R0341,20,Female,Law,2nd Year,Debit/Credit Card,Amex,Several Times a Week,Online Payment,Difficult,Neutral,Very Satisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Rarely,Not Sure
+R0342,18,Male,Law,1st Year,Bank Transfer,BEFTN/RTGS,Weekly,Convenience,Neutral,Neutral,Dissatisfied,Other,"Below ৳1,000",Yes,Sometimes,Probably Not
+R0343,18,Male,Business Administration,1st Year,Bank Transfer,BEFTN/RTGS,Monthly,Suitable for Large Payments,Difficult,Not Concerned,Satisfied,Transport,"৳1,000–৳3,000",Yes,Rarely,Definitely
+R0344,24,Female,English,3rd Year,Debit/Credit Card,Mastercard,Monthly,Rewards,Very Easy,Not Concerned,Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Sometimes,Probably
+R0345,20,Male,Electrical Engineering,2nd Year,Debit/Credit Card,Amex,Weekly,Security,Easy,Neutral,Neutral,Shopping,"৳1,000–৳3,000",Yes,Never,Definitely
+R0346,20,Male,Economics,3rd Year,Internet Banking,Bank Website,Weekly,Suitable for Large Payments,Neutral,Not Concerned,Dissatisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Never,Not Sure
+R0347,18,Female,Economics,1st Year,Mobile Wallet,bKash,Occasionally,Convenience,Neutral,Concerned,Satisfied,Shopping,"৳5,001–৳10,000",Yes,Rarely,Probably
+R0348,18,Female,Accounting,1st Year,Internet Banking,Bank App,Daily,Convenience,Easy,Concerned,Neutral,Food and Drinks,"Below ৳1,000",Yes,Never,Probably Not
+R0349,22,Female,Business Administration,4th Year,Mobile Wallet,Rocket,Monthly,Convenience,Easy,Neutral,Satisfied,Tuition/University Fees,"৳5,001–৳10,000",Yes,Rarely,Probably
+R0350,20,Male,Electrical Engineering,3rd Year,Mobile Wallet,Upay,Several Times a Week,Easy Transaction Records,Very Easy,Concerned,Satisfied,Food and Drinks,"৳5,001–৳10,000",Yes,Sometimes,Probably
+R0351,18,Female,Business Administration,1st Year,Debit/Credit Card,Visa,Weekly,Rewards,Easy,Neutral,Dissatisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Sometimes,Not Sure
+R0352,22,Male,English,4th Year,Mobile Wallet,bKash,Occasionally,Cashback/Offers,Very Easy,Not Concerned,Very Satisfied,Shopping,"৳3,001–৳5,000",Yes,Rarely,Definitely
+R0353,22,Male,Business Administration,4th Year,Debit/Credit Card,Visa,Occasionally,Rewards,Easy,Neutral,Dissatisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Rarely,Definitely
+R0354,23,Prefer not to say,Computer Science,3rd Year,Bank Transfer,Bank App,Daily,Security,Easy,Very Concerned,Satisfied,Shopping,"Above ৳10,000",Yes,Rarely,Probably
+R0355,19,Male,Business Administration,2nd Year,Internet Banking,Bank Website,Occasionally,Convenience,Easy,Neutral,Neutral,Other,"Above ৳10,000",Yes,Never,Probably
+R0356,18,Female,English,1st Year,Cash,Cash,Weekly,No Internet Required,Easy,Neutral,Neutral,Tuition/University Fees,"৳1,000–৳3,000",No,Sometimes,Probably
+R0357,20,Female,Accounting,2nd Year,Bank Transfer,BEFTN/RTGS,Daily,Convenience,Very Easy,Neutral,Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Rarely,Definitely
+R0358,20,Male,Computer Science,3rd Year,Debit/Credit Card,Mastercard,Several Times a Week,Online Payment,Neutral,Neutral,Very Satisfied,Tuition/University Fees,"৳5,001–৳10,000",Yes,Rarely,Not Sure
+R0359,20,Female,Accounting,1st Year,Mobile Wallet,Upay,Weekly,Convenience,Neutral,Concerned,Neutral,Tuition/University Fees,"৳5,001–৳10,000",Yes,Rarely,Probably
+R0360,20,Female,Computer Science,3rd Year,Bank Transfer,Bank App,Several Times a Week,Security,Easy,Concerned,Satisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Rarely,Probably
+R0361,20,Female,English,4th Year,Cash,Cash,Several Times a Week,No Internet Required,Easy,Neutral,Very Satisfied,Food and Drinks,"৳1,000–৳3,000",No,Rarely,Not Sure
+R0362,20,Female,Business Administration,3rd Year,Bank Transfer,Branch Counter,Occasionally,Direct Payment,Easy,Concerned,Very Satisfied,Transport,"Below ৳1,000",Yes,Rarely,Probably
+R0363,18,Female,Electrical Engineering,1st Year,Bank Transfer,Bank App,Several Times a Week,Security,Very Easy,Neutral,Dissatisfied,Food and Drinks,"৳5,001–৳10,000",Yes,Rarely,Probably
+R0364,18,Female,Electrical Engineering,1st Year,Mobile Wallet,bKash,Monthly,Cashback/Offers,Very Easy,Not Concerned,Very Dissatisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Rarely,Probably
+R0365,20,Female,Pharmacy,1st Year,Bank Transfer,Bank App,Weekly,Security,Very Easy,Concerned,Very Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Never,Definitely
+R0366,21,Male,Computer Science,3rd Year,Cash,Cash,Several Times a Week,Personal Preference,Neutral,Neutral,Neutral,Shopping,"৳1,000–৳3,000",No,Sometimes,Not Sure
+R0367,19,Female,Law,1st Year,Debit/Credit Card,Mastercard,Monthly,Security,Neutral,Neutral,Very Satisfied,Transport,"৳1,000–৳3,000",Yes,Sometimes,Probably
+R0368,18,Male,Business Administration,2nd Year,Mobile Wallet,Nagad,Several Times a Week,Easy Transaction Records,Easy,Neutral,Dissatisfied,Shopping,"৳5,001–৳10,000",Yes,Never,Probably
+R0369,18,Female,Pharmacy,1st Year,Mobile Wallet,Nagad,Daily,Convenience,Very Easy,Concerned,Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Rarely,Probably Not
+R0370,20,Male,Accounting,3rd Year,Mobile Wallet,Nagad,Occasionally,Easy Transaction Records,Neutral,Concerned,Neutral,Food and Drinks,"৳5,001–৳10,000",Yes,Never,Probably
+R0371,21,Male,Computer Science,3rd Year,Mobile Wallet,Rocket,Weekly,Cashback/Offers,Easy,Neutral,Very Satisfied,Food and Drinks,"৳5,001–৳10,000",Yes,Never,Probably
+R0372,24,Male,Business Administration,3rd Year,Internet Banking,Bank Website,Monthly,Convenience,Easy,Not Concerned,Dissatisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Never,Definitely
+R0373,18,Male,Electrical Engineering,1st Year,Cash,Cash,Monthly,No Transaction Fee,Neutral,Very Concerned,Satisfied,Food and Drinks,"৳3,001–৳5,000",No,Never,Probably
+R0374,22,Female,Computer Science,3rd Year,Mobile Wallet,Nagad,Monthly,Cashback/Offers,Easy,Concerned,Satisfied,Transport,"৳5,001–৳10,000",Yes,Never,Probably Not
+R0375,20,Male,Pharmacy,4th Year,Debit/Credit Card,Mastercard,Several Times a Week,Online Payment,Very Easy,Very Concerned,Satisfied,Shopping,"৳1,000–৳3,000",Yes,Never,Probably
+R0376,21,Female,Business Administration,4th Year,Mobile Wallet,bKash,Several Times a Week,Speed,Easy,Concerned,Very Dissatisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Never,Definitely
+R0377,19,Male,Law,4th Year,Bank Transfer,BEFTN/RTGS,Weekly,Suitable for Large Payments,Easy,Concerned,Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Never,Definitely
+R0378,21,Male,Computer Science,4th Year,Bank Transfer,Branch Counter,Weekly,Security,Neutral,Neutral,Neutral,Shopping,"৳5,001–৳10,000",Yes,Never,Probably
+R0379,22,Female,Accounting,3rd Year,Mobile Wallet,bKash,Monthly,Speed,Very Easy,Neutral,Satisfied,Other,"৳1,000–৳3,000",Yes,Rarely,Definitely
+R0380,19,Female,English,1st Year,Bank Transfer,Bank App,Weekly,Convenience,Easy,Neutral,Very Satisfied,Utility Bills,"৳3,001–৳5,000",Yes,Sometimes,Not Sure
+R0381,24,Female,Business Administration,4th Year,Bank Transfer,Branch Counter,Weekly,Suitable for Large Payments,Very Easy,Concerned,Satisfied,Food and Drinks,"৳5,001–৳10,000",Yes,Sometimes,Not Sure
+R0382,18,Male,Economics,1st Year,Mobile Wallet,Upay,Occasionally,Convenience,Easy,Concerned,Neutral,Shopping,"৳3,001–৳5,000",Yes,Often,Not Sure
+R0383,21,Female,Computer Science,2nd Year,Mobile Wallet,bKash,Several Times a Week,Convenience,Easy,Neutral,Satisfied,Utility Bills,"Below ৳1,000",Yes,Sometimes,Not Sure
+R0384,21,Male,Business Administration,4th Year,Bank Transfer,BEFTN/RTGS,Daily,Direct Payment,Easy,Concerned,Neutral,Transport,"৳1,000–৳3,000",Yes,Never,Probably
+R0385,23,Male,Computer Science,4th Year,Bank Transfer,Bank App,Occasionally,Convenience,Very Difficult,Concerned,Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Sometimes,Probably
+R0386,22,Female,Accounting,2nd Year,Internet Banking,Bank Website,Monthly,Direct Payment,Very Easy,Neutral,Neutral,Other,"৳3,001–৳5,000",Yes,Never,Probably
+R0387,22,Prefer not to say,Accounting,4th Year,Mobile Wallet,Nagad,Monthly,Easy Transaction Records,Easy,Neutral,Dissatisfied,Tuition/University Fees,"Below ৳1,000",Yes,Sometimes,Definitely
+R0388,18,Male,Pharmacy,1st Year,Internet Banking,Bank App,Daily,Convenience,Difficult,Neutral,Very Satisfied,Other,"৳3,001–৳5,000",Yes,Sometimes,Probably Not
+R0389,21,Male,Economics,1st Year,Mobile Wallet,Rocket,Monthly,Easy Transaction Records,Neutral,Neutral,Very Satisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Never,Definitely
+R0390,18,Female,Business Administration,1st Year,Debit/Credit Card,Visa,Weekly,Online Payment,Easy,Neutral,Satisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Rarely,Probably
+R0391,20,Female,Electrical Engineering,3rd Year,Bank Transfer,BEFTN/RTGS,Weekly,Suitable for Large Payments,Neutral,Neutral,Neutral,Transport,"Below ৳1,000",Yes,Sometimes,Definitely
+R0392,19,Female,Computer Science,1st Year,Internet Banking,Bank Website,Weekly,Suitable for Large Payments,Easy,Very Concerned,Very Satisfied,Shopping,"৳3,001–৳5,000",Yes,Rarely,Probably
+R0393,22,Male,Economics,3rd Year,Mobile Wallet,Rocket,Several Times a Week,Cashback/Offers,Easy,Very Concerned,Dissatisfied,Utility Bills,"Below ৳1,000",Yes,Rarely,Definitely
+R0394,21,Female,Computer Science,2nd Year,Mobile Wallet,bKash,Several Times a Week,Easy Transaction Records,Very Easy,Neutral,Neutral,Other,"৳5,001–৳10,000",Yes,Never,Not Sure
+R0395,21,Female,Economics,2nd Year,Bank Transfer,Branch Counter,Weekly,Security,Easy,Very Concerned,Neutral,Tuition/University Fees,"Below ৳1,000",Yes,Rarely,Probably
+R0396,21,Male,English,3rd Year,Debit/Credit Card,Mastercard,Several Times a Week,Security,Neutral,Very Concerned,Neutral,Food and Drinks,"Below ৳1,000",Yes,Never,Probably
+R0397,21,Female,Accounting,3rd Year,Cash,Cash,Monthly,No Transaction Fee,Easy,Concerned,Dissatisfied,Utility Bills,"Above ৳10,000",No,Sometimes,Definitely
+R0398,21,Female,Electrical Engineering,2nd Year,Cash,Cash,Monthly,No Transaction Fee,Neutral,Neutral,Very Satisfied,Food and Drinks,"৳3,001–৳5,000",No,Never,Probably
+R0399,21,Female,Economics,1st Year,Debit/Credit Card,Amex,Daily,Security,Easy,Concerned,Neutral,Tuition/University Fees,"৳3,001–৳5,000",Yes,Never,Probably
+R0400,20,Female,Economics,4th Year,Internet Banking,Bank App,Several Times a Week,Convenience,Easy,Very Concerned,Satisfied,Transport,"৳3,001–৳5,000",Yes,Often,Not Sure
+R0401,23,Female,Accounting,3rd Year,Mobile Wallet,Rocket,Occasionally,Speed,Easy,Neutral,Dissatisfied,Utility Bills,"৳1,000–৳3,000",Yes,Rarely,Probably Not
+R0402,23,Female,Accounting,4th Year,Mobile Wallet,Nagad,Daily,Speed,Easy,Concerned,Very Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Never,Definitely
+R0403,20,Male,Computer Science,1st Year,Mobile Wallet,Rocket,Monthly,Speed,Very Easy,Concerned,Neutral,Transport,"৳3,001–৳5,000",Yes,Never,Probably
+R0404,21,Male,Business Administration,4th Year,Debit/Credit Card,Amex,Weekly,Convenience,Neutral,Neutral,Very Satisfied,Shopping,"৳1,000–৳3,000",Yes,Never,Definitely
+R0405,22,Female,Business Administration,4th Year,Bank Transfer,Branch Counter,Occasionally,Security,Very Easy,Neutral,Very Satisfied,Utility Bills,"৳3,001–৳5,000",Yes,Never,Definitely
+R0406,23,Male,English,4th Year,Bank Transfer,BEFTN/RTGS,Weekly,Security,Easy,Very Concerned,Dissatisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Never,Probably
+R0407,19,Female,Accounting,2nd Year,Mobile Wallet,bKash,Daily,Speed,Difficult,Neutral,Very Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Never,Not Sure
+R0408,24,Male,English,4th Year,Cash,Cash,Weekly,No Transaction Fee,Very Easy,Concerned,Satisfied,Utility Bills,"৳3,001–৳5,000",No,Sometimes,Not Sure
+R0409,19,Female,Business Administration,2nd Year,Bank Transfer,Branch Counter,Monthly,Direct Payment,Very Easy,Not Concerned,Neutral,Tuition/University Fees,"৳1,000–৳3,000",Yes,Never,Definitely
+R0410,24,Male,Electrical Engineering,4th Year,Mobile Wallet,bKash,Several Times a Week,Cashback/Offers,Difficult,Concerned,Satisfied,Food and Drinks,"Below ৳1,000",Yes,Often,Definitely
+R0411,18,Male,Accounting,1st Year,Mobile Wallet,Rocket,Several Times a Week,Cashback/Offers,Very Easy,Neutral,Satisfied,Transport,"Below ৳1,000",Yes,Never,Not Sure
+R0412,19,Prefer not to say,Law,3rd Year,Bank Transfer,BEFTN/RTGS,Several Times a Week,Convenience,Easy,Very Concerned,Satisfied,Utility Bills,"৳5,001–৳10,000",Yes,Never,Probably
+R0413,18,Male,Law,1st Year,Debit/Credit Card,Visa,Occasionally,Rewards,Difficult,Not Concerned,Satisfied,Transport,"৳1,000–৳3,000",Yes,Sometimes,Probably
+R0414,21,Female,English,2nd Year,Cash,Cash,Several Times a Week,Personal Preference,Very Easy,Concerned,Satisfied,Food and Drinks,"৳3,001–৳5,000",No,Sometimes,Definitely
+R0415,19,Female,Computer Science,2nd Year,Mobile Wallet,Upay,Daily,Cashback/Offers,Very Easy,Neutral,Very Satisfied,Shopping,"৳5,001–৳10,000",Yes,Rarely,Definitely
+R0416,18,Female,Business Administration,1st Year,Mobile Wallet,Upay,Occasionally,Wide Acceptance,Very Easy,Neutral,Satisfied,Transport,"৳5,001–৳10,000",Yes,Never,Probably
+R0417,20,Female,Electrical Engineering,1st Year,Bank Transfer,Bank App,Occasionally,Suitable for Large Payments,Very Easy,Not Concerned,Satisfied,Food and Drinks,"৳5,001–৳10,000",Yes,Often,Definitely
+R0418,23,Female,Economics,3rd Year,Mobile Wallet,Rocket,Monthly,Speed,Very Easy,Concerned,Neutral,Other,"৳1,000–৳3,000",Yes,Rarely,Probably
+R0419,20,Male,Business Administration,3rd Year,Debit/Credit Card,Mastercard,Daily,Convenience,Easy,Neutral,Dissatisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Rarely,Probably
+R0420,24,Female,Economics,4th Year,Cash,Cash,Weekly,No Transaction Fee,Easy,Not Concerned,Neutral,Shopping,"৳5,001–৳10,000",No,Never,Probably
+R0421,23,Female,Business Administration,4th Year,Bank Transfer,BEFTN/RTGS,Occasionally,Security,Very Difficult,Concerned,Satisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Sometimes,Probably
+R0422,19,Male,Computer Science,1st Year,Mobile Wallet,Rocket,Monthly,Wide Acceptance,Difficult,Concerned,Neutral,Other,"৳1,000–৳3,000",Yes,Never,Definitely
+R0423,19,Male,Economics,3rd Year,Internet Banking,Bank App,Occasionally,Suitable for Large Payments,Very Easy,Neutral,Satisfied,Shopping,"৳3,001–৳5,000",Yes,Sometimes,Definitely
+R0424,18,Female,Electrical Engineering,1st Year,Internet Banking,Bank App,Several Times a Week,Direct Payment,Easy,Concerned,Neutral,Transport,"৳1,000–৳3,000",Yes,Never,Probably
+R0425,21,Female,Accounting,3rd Year,Mobile Wallet,bKash,Occasionally,Wide Acceptance,Very Easy,Concerned,Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Never,Definitely
+R0426,19,Male,Accounting,1st Year,Debit/Credit Card,Visa,Daily,Security,Easy,Neutral,Satisfied,Shopping,"৳3,001–৳5,000",Yes,Never,Definitely
+R0427,18,Male,Accounting,1st Year,Mobile Wallet,Rocket,Weekly,Cashback/Offers,Easy,Neutral,Very Satisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Sometimes,Probably
+R0428,21,Female,Business Administration,4th Year,Cash,Cash,Occasionally,Personal Preference,Easy,Neutral,Very Satisfied,Shopping,"৳5,001–৳10,000",No,Rarely,Definitely
+R0429,19,Male,Pharmacy,3rd Year,Mobile Wallet,bKash,Monthly,Speed,Very Easy,Not Concerned,Satisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Rarely,Definitely
+R0430,20,Female,Law,2nd Year,Debit/Credit Card,Visa,Weekly,Rewards,Difficult,Not Concerned,Satisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Never,Probably
+R0431,22,Male,Economics,3rd Year,Mobile Wallet,bKash,Weekly,Wide Acceptance,Easy,Concerned,Satisfied,Shopping,"৳1,000–৳3,000",Yes,Sometimes,Not Sure
+R0432,21,Male,Business Administration,2nd Year,Bank Transfer,Branch Counter,Weekly,Suitable for Large Payments,Very Easy,Neutral,Neutral,Shopping,"Above ৳10,000",Yes,Sometimes,Probably
+R0433,22,Female,Business Administration,3rd Year,Debit/Credit Card,Amex,Weekly,Security,Easy,Concerned,Very Dissatisfied,Transport,"৳1,000–৳3,000",Yes,Rarely,Probably Not
+R0434,20,Male,Pharmacy,3rd Year,Cash,Cash,Daily,No Internet Required,Neutral,Neutral,Satisfied,Transport,"৳1,000–৳3,000",No,Rarely,Probably Not
+R0435,21,Female,Business Administration,1st Year,Bank Transfer,Branch Counter,Weekly,Convenience,Easy,Concerned,Very Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Never,Definitely
+R0436,19,Female,Business Administration,2nd Year,Bank Transfer,BEFTN/RTGS,Monthly,Direct Payment,Easy,Not Concerned,Satisfied,Other,"৳5,001–৳10,000",Yes,Sometimes,Not Sure
+R0437,21,Male,Electrical Engineering,2nd Year,Mobile Wallet,bKash,Monthly,Cashback/Offers,Neutral,Concerned,Satisfied,Other,"৳5,001–৳10,000",Yes,Rarely,Not Sure
+R0438,20,Female,Accounting,3rd Year,Mobile Wallet,bKash,Several Times a Week,Cashback/Offers,Very Easy,Concerned,Neutral,Shopping,"৳1,000–৳3,000",Yes,Never,Definitely
+R0439,18,Female,Computer Science,1st Year,Bank Transfer,BEFTN/RTGS,Weekly,Direct Payment,Difficult,Not Concerned,Very Satisfied,Other,"৳3,001–৳5,000",Yes,Rarely,Probably
+R0440,20,Male,Computer Science,3rd Year,Bank Transfer,Branch Counter,Weekly,Direct Payment,Difficult,Neutral,Satisfied,Food and Drinks,"Below ৳1,000",Yes,Often,Not Sure
+R0441,22,Male,English,3rd Year,Bank Transfer,Bank App,Monthly,Suitable for Large Payments,Very Easy,Neutral,Satisfied,Other,"৳3,001–৳5,000",Yes,Never,Probably
+R0442,20,Male,Computer Science,1st Year,Internet Banking,Bank App,Several Times a Week,Convenience,Easy,Not Concerned,Satisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Sometimes,Probably
+R0443,20,Male,Electrical Engineering,2nd Year,Mobile Wallet,Upay,Occasionally,Easy Transaction Records,Easy,Very Concerned,Neutral,Food and Drinks,"৳5,001–৳10,000",Yes,Rarely,Not Sure
+R0444,18,Female,Computer Science,1st Year,Bank Transfer,BEFTN/RTGS,Weekly,Suitable for Large Payments,Neutral,Neutral,Very Satisfied,Tuition/University Fees,"Below ৳1,000",Yes,Sometimes,Definitely
+R0445,21,Male,Accounting,2nd Year,Mobile Wallet,Rocket,Weekly,Wide Acceptance,Very Easy,Not Concerned,Satisfied,Transport,"৳1,000–৳3,000",Yes,Often,Probably
+R0446,18,Male,Accounting,2nd Year,Mobile Wallet,Upay,Daily,Cashback/Offers,Easy,Very Concerned,Satisfied,Shopping,"৳5,001–৳10,000",Yes,Sometimes,Probably
+R0447,24,Female,Electrical Engineering,3rd Year,Mobile Wallet,Rocket,Monthly,Cashback/Offers,Difficult,Neutral,Neutral,Other,"Below ৳1,000",Yes,Sometimes,Not Sure
+R0448,21,Female,Accounting,3rd Year,Internet Banking,Bank App,Weekly,Security,Difficult,Concerned,Satisfied,Shopping,"৳5,001–৳10,000",Yes,Rarely,Definitely
+R0449,22,Female,Economics,4th Year,Cash,Cash,Several Times a Week,No Transaction Fee,Easy,Neutral,Dissatisfied,Transport,"৳1,000–৳3,000",No,Sometimes,Probably Not
+R0450,23,Male,Economics,4th Year,Mobile Wallet,Nagad,Several Times a Week,Convenience,Easy,Concerned,Satisfied,Transport,"Above ৳10,000",Yes,Never,Definitely
+R0451,19,Male,Pharmacy,1st Year,Debit/Credit Card,Amex,Monthly,Convenience,Easy,Concerned,Very Satisfied,Shopping,"৳5,001–৳10,000",Yes,Never,Probably
+R0452,21,Female,Business Administration,3rd Year,Mobile Wallet,bKash,Weekly,Easy Transaction Records,Difficult,Concerned,Satisfied,Tuition/University Fees,"৳5,001–৳10,000",Yes,Never,Probably Not
+R0453,20,Male,Accounting,3rd Year,Bank Transfer,Branch Counter,Occasionally,Suitable for Large Payments,Easy,Neutral,Very Satisfied,Shopping,"Below ৳1,000",Yes,Sometimes,Not Sure
+R0454,20,Male,English,2nd Year,Mobile Wallet,Rocket,Several Times a Week,Convenience,Neutral,Concerned,Satisfied,Other,"৳1,000–৳3,000",Yes,Never,Probably
+R0455,19,Female,Accounting,1st Year,Cash,Cash,Occasionally,Wide Acceptance,Neutral,Concerned,Dissatisfied,Tuition/University Fees,"৳3,001–৳5,000",No,Often,Probably
+R0456,19,Male,Business Administration,1st Year,Bank Transfer,BEFTN/RTGS,Several Times a Week,Convenience,Easy,Concerned,Very Satisfied,Tuition/University Fees,"Below ৳1,000",Yes,Never,Definitely
+R0457,18,Male,Law,3rd Year,Debit/Credit Card,Mastercard,Monthly,Security,Very Easy,Concerned,Satisfied,Food and Drinks,"৳5,001–৳10,000",Yes,Rarely,Probably
+R0458,19,Female,English,1st Year,Debit/Credit Card,Visa,Daily,Rewards,Easy,Neutral,Very Satisfied,Food and Drinks,"Above ৳10,000",Yes,Never,Definitely
+R0459,18,Male,Accounting,2nd Year,Cash,Cash,Monthly,No Transaction Fee,Neutral,Not Concerned,Satisfied,Food and Drinks,"Below ৳1,000",No,Never,Probably Not
+R0460,26,Male,Business Administration,4th Year,Debit/Credit Card,Mastercard,Weekly,Rewards,Very Difficult,Neutral,Very Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Never,Probably
+R0461,22,Prefer not to say,Electrical Engineering,3rd Year,Debit/Credit Card,Visa,Several Times a Week,Convenience,Easy,Not Concerned,Neutral,Shopping,"Above ৳10,000",Yes,Rarely,Probably
+R0462,20,Male,Economics,1st Year,Mobile Wallet,bKash,Occasionally,Speed,Neutral,Concerned,Neutral,Shopping,"৳1,000–৳3,000",Yes,Never,Definitely
+R0463,23,Female,Law,4th Year,Bank Transfer,Bank App,Weekly,Security,Very Easy,Neutral,Satisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Sometimes,Probably
+R0464,22,Female,Computer Science,3rd Year,Mobile Wallet,bKash,Occasionally,Cashback/Offers,Neutral,Not Concerned,Satisfied,Transport,"৳3,001–৳5,000",Yes,Never,Definitely
+R0465,21,Female,Accounting,4th Year,Cash,Cash,Several Times a Week,No Internet Required,Easy,Not Concerned,Dissatisfied,Transport,"৳3,001–৳5,000",No,Never,Definitely
+R0466,20,Female,Business Administration,1st Year,Mobile Wallet,bKash,Daily,Wide Acceptance,Easy,Very Concerned,Very Satisfied,Food and Drinks,"৳5,001–৳10,000",Yes,Never,Definitely
+R0467,23,Male,Computer Science,4th Year,Mobile Wallet,bKash,Monthly,Speed,Neutral,Concerned,Satisfied,Shopping,"৳1,000–৳3,000",Yes,Never,Definitely
+R0468,21,Female,English,3rd Year,Bank Transfer,Branch Counter,Several Times a Week,Direct Payment,Neutral,Concerned,Very Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Rarely,Definitely
+R0469,20,Male,Business Administration,1st Year,Bank Transfer,Branch Counter,Weekly,Security,Very Easy,Very Concerned,Very Satisfied,Tuition/University Fees,"Above ৳10,000",Yes,Sometimes,Probably
+R0470,21,Female,Computer Science,2nd Year,Internet Banking,Bank App,Several Times a Week,Convenience,Easy,Not Concerned,Satisfied,Transport,"Below ৳1,000",Yes,Rarely,Definitely
+R0471,19,Male,Computer Science,1st Year,Debit/Credit Card,Amex,Monthly,Online Payment,Easy,Very Concerned,Very Satisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Rarely,Definitely
+R0472,18,Female,English,1st Year,Bank Transfer,BEFTN/RTGS,Weekly,Suitable for Large Payments,Neutral,Neutral,Very Satisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Rarely,Probably
+R0473,20,Female,Accounting,1st Year,Internet Banking,Bank App,Weekly,Suitable for Large Payments,Easy,Not Concerned,Neutral,Tuition/University Fees,"৳3,001–৳5,000",Yes,Never,Probably
+R0474,21,Female,Law,1st Year,Internet Banking,Bank Website,Monthly,Security,Easy,Not Concerned,Satisfied,Other,"Above ৳10,000",Yes,Never,Probably
+R0475,20,Male,Accounting,4th Year,Bank Transfer,Bank App,Occasionally,Convenience,Very Easy,Neutral,Satisfied,Shopping,"৳3,001–৳5,000",Yes,Rarely,Not Sure
+R0476,23,Male,Electrical Engineering,3rd Year,Mobile Wallet,bKash,Daily,Easy Transaction Records,Easy,Concerned,Dissatisfied,Shopping,"৳5,001–৳10,000",Yes,Never,Not Sure
+R0477,20,Female,Electrical Engineering,2nd Year,Mobile Wallet,Rocket,Several Times a Week,Wide Acceptance,Very Easy,Neutral,Neutral,Transport,"৳3,001–৳5,000",Yes,Sometimes,Not Sure
+R0478,21,Female,Law,2nd Year,Internet Banking,Bank Website,Occasionally,Suitable for Large Payments,Neutral,Concerned,Very Satisfied,Transport,"৳1,000–৳3,000",Yes,Sometimes,Not Sure
+R0479,23,Female,Accounting,4th Year,Debit/Credit Card,Amex,Weekly,Rewards,Easy,Very Concerned,Satisfied,Transport,"৳1,000–৳3,000",Yes,Never,Probably
+R0480,19,Male,Electrical Engineering,2nd Year,Mobile Wallet,Upay,Monthly,Convenience,Easy,Neutral,Satisfied,Shopping,"Above ৳10,000",Yes,Never,Probably Not
+R0481,20,Male,Accounting,2nd Year,Bank Transfer,Branch Counter,Weekly,Suitable for Large Payments,Very Easy,Concerned,Dissatisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Sometimes,Definitely
+R0482,20,Male,Computer Science,1st Year,Debit/Credit Card,Amex,Several Times a Week,Rewards,Neutral,Concerned,Neutral,Utility Bills,"৳1,000–৳3,000",Yes,Sometimes,Not Sure
+R0483,21,Male,Business Administration,1st Year,Mobile Wallet,Nagad,Monthly,Cashback/Offers,Neutral,Not Concerned,Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Often,Probably Not
+R0484,20,Female,Computer Science,1st Year,Bank Transfer,Branch Counter,Monthly,Direct Payment,Very Easy,Very Concerned,Dissatisfied,Transport,"৳5,001–৳10,000",Yes,Sometimes,Probably
+R0485,20,Male,Business Administration,3rd Year,Internet Banking,Bank Website,Monthly,Convenience,Difficult,Neutral,Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Rarely,Probably
+R0486,21,Female,Pharmacy,3rd Year,Mobile Wallet,Nagad,Weekly,Convenience,Easy,Concerned,Satisfied,Shopping,"৳1,000–৳3,000",Yes,Never,Probably
+R0487,20,Male,Business Administration,2nd Year,Debit/Credit Card,Amex,Several Times a Week,Security,Very Easy,Neutral,Satisfied,Food and Drinks,"৳5,001–৳10,000",Yes,Never,Definitely
+R0488,21,Female,Computer Science,3rd Year,Cash,Cash,Weekly,Wide Acceptance,Very Easy,Concerned,Very Satisfied,Transport,"৳1,000–৳3,000",No,Never,Not Sure
+R0489,21,Male,Electrical Engineering,1st Year,Bank Transfer,Bank App,Monthly,Security,Easy,Neutral,Satisfied,Shopping,"৳1,000–৳3,000",Yes,Sometimes,Definitely
+R0490,19,Female,Business Administration,3rd Year,Bank Transfer,Bank App,Occasionally,Convenience,Very Easy,Neutral,Satisfied,Other,"Below ৳1,000",Yes,Often,Definitely
+R0491,23,Female,Economics,4th Year,Mobile Wallet,Upay,Several Times a Week,Wide Acceptance,Easy,Not Concerned,Very Satisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Rarely,Probably
+R0492,22,Female,Economics,3rd Year,Bank Transfer,Bank App,Monthly,Security,Neutral,Very Concerned,Very Dissatisfied,Shopping,"৳5,001–৳10,000",Yes,Never,Not Sure
+R0493,20,Female,Electrical Engineering,3rd Year,Debit/Credit Card,Mastercard,Several Times a Week,Online Payment,Very Easy,Neutral,Very Satisfied,Food and Drinks,"৳5,001–৳10,000",Yes,Never,Definitely
+R0494,22,Female,English,2nd Year,Cash,Cash,Weekly,Wide Acceptance,Neutral,Neutral,Very Satisfied,Tuition/University Fees,"৳5,001–৳10,000",No,Sometimes,Probably Not
+R0495,18,Male,Electrical Engineering,1st Year,Debit/Credit Card,Visa,Several Times a Week,Rewards,Neutral,Neutral,Very Satisfied,Shopping,"Below ৳1,000",Yes,Never,Definitely
+R0496,22,Male,Electrical Engineering,4th Year,Debit/Credit Card,Amex,Occasionally,Rewards,Easy,Not Concerned,Very Dissatisfied,Other,"৳1,000–৳3,000",Yes,Never,Not Sure
+R0497,18,Female,Economics,2nd Year,Cash,Cash,Several Times a Week,No Internet Required,Neutral,Neutral,Neutral,Food and Drinks,"৳1,000–৳3,000",No,Never,Probably
+R0498,21,Male,Accounting,1st Year,Mobile Wallet,Nagad,Several Times a Week,Speed,Easy,Neutral,Very Satisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Rarely,Probably
+R0499,21,Male,Business Administration,3rd Year,Bank Transfer,Branch Counter,Several Times a Week,Security,Easy,Very Concerned,Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Never,Probably
+R0500,19,Male,Business Administration,1st Year,Internet Banking,Bank App,Several Times a Week,Suitable for Large Payments,Very Easy,Neutral,Satisfied,Tuition/University Fees,"Below ৳1,000",Yes,Never,Probably
+R0501,22,Male,Law,2nd Year,Mobile Wallet,Rocket,Monthly,Easy Transaction Records,Easy,Not Concerned,Dissatisfied,Food and Drinks,"Below ৳1,000",Yes,Sometimes,Probably
+R0502,18,Male,Accounting,3rd Year,Cash,Cash,Occasionally,Personal Preference,Very Easy,Not Concerned,Very Satisfied,Food and Drinks,"৳3,001–৳5,000",No,Sometimes,Probably Not
+R0503,20,Male,Law,1st Year,Bank Transfer,Branch Counter,Monthly,Suitable for Large Payments,Neutral,Neutral,Satisfied,Other,"৳1,000–৳3,000",Yes,Never,Not Sure
+R0504,23,Male,Accounting,4th Year,Mobile Wallet,Nagad,Occasionally,Easy Transaction Records,Very Easy,Neutral,Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Sometimes,Not Sure
+R0505,18,Prefer not to say,Business Administration,1st Year,Mobile Wallet,Nagad,Several Times a Week,Easy Transaction Records,Easy,Not Concerned,Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Never,Definitely
+R0506,21,Male,Accounting,3rd Year,Cash,Cash,Weekly,No Internet Required,Neutral,Not Concerned,Satisfied,Shopping,"৳1,000–৳3,000",No,Sometimes,Probably
+R0507,20,Female,Computer Science,3rd Year,Debit/Credit Card,Visa,Several Times a Week,Security,Difficult,Concerned,Dissatisfied,Utility Bills,"৳3,001–৳5,000",Yes,Rarely,Not Sure
+R0508,19,Female,Business Administration,2nd Year,Debit/Credit Card,Amex,Monthly,Rewards,Easy,Concerned,Neutral,Tuition/University Fees,"৳5,001–৳10,000",Yes,Never,Probably
+R0509,20,Male,Computer Science,4th Year,Mobile Wallet,Rocket,Several Times a Week,Cashback/Offers,Easy,Neutral,Satisfied,Utility Bills,"৳3,001–৳5,000",Yes,Never,Probably
+R0510,22,Female,Electrical Engineering,3rd Year,Mobile Wallet,Upay,Several Times a Week,Convenience,Easy,Not Concerned,Very Satisfied,Shopping,"Above ৳10,000",Yes,Never,Probably
+R0511,23,Male,Computer Science,3rd Year,Mobile Wallet,Rocket,Weekly,Convenience,Difficult,Very Concerned,Very Satisfied,Tuition/University Fees,"৳5,001–৳10,000",Yes,Never,Definitely
+R0512,19,Prefer not to say,Computer Science,3rd Year,Internet Banking,Bank App,Monthly,Security,Neutral,Neutral,Satisfied,Transport,"৳3,001–৳5,000",Yes,Sometimes,Definitely
+R0513,21,Male,Pharmacy,4th Year,Mobile Wallet,Nagad,Daily,Speed,Easy,Not Concerned,Satisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Rarely,Probably
+R0514,20,Female,Accounting,1st Year,Cash,Cash,Several Times a Week,Personal Preference,Difficult,Neutral,Neutral,Food and Drinks,"৳1,000–৳3,000",No,Never,Definitely
+R0515,25,Male,Economics,4th Year,Mobile Wallet,Rocket,Several Times a Week,Easy Transaction Records,Very Easy,Concerned,Satisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Rarely,Probably Not
+R0516,18,Male,Pharmacy,2nd Year,Bank Transfer,BEFTN/RTGS,Several Times a Week,Security,Very Easy,Neutral,Satisfied,Food and Drinks,"Below ৳1,000",Yes,Never,Not Sure
+R0517,18,Female,Computer Science,1st Year,Cash,Cash,Several Times a Week,No Transaction Fee,Difficult,Very Concerned,Neutral,Food and Drinks,"৳3,001–৳5,000",No,Rarely,Probably
+R0518,19,Male,Economics,2nd Year,Mobile Wallet,bKash,Several Times a Week,Convenience,Neutral,Not Concerned,Satisfied,Food and Drinks,"Below ৳1,000",Yes,Rarely,Not Sure
+R0519,19,Male,Economics,2nd Year,Bank Transfer,Branch Counter,Occasionally,Direct Payment,Easy,Neutral,Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Never,Probably
+R0520,24,Male,Business Administration,4th Year,Mobile Wallet,Rocket,Monthly,Convenience,Very Easy,Neutral,Very Satisfied,Food and Drinks,"Below ৳1,000",Yes,Never,Probably
+R0521,19,Female,English,2nd Year,Internet Banking,Bank App,Weekly,Security,Easy,Concerned,Satisfied,Shopping,"Below ৳1,000",Yes,Rarely,Not Sure
+R0522,23,Male,Law,2nd Year,Internet Banking,Bank Website,Occasionally,Suitable for Large Payments,Easy,Neutral,Very Satisfied,Shopping,"Below ৳1,000",Yes,Rarely,Definitely
+R0523,23,Female,Law,4th Year,Bank Transfer,Bank App,Weekly,Direct Payment,Very Easy,Concerned,Dissatisfied,Other,"৳5,001–৳10,000",Yes,Never,Probably
+R0524,23,Male,Economics,4th Year,Mobile Wallet,Upay,Weekly,Convenience,Very Easy,Neutral,Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Sometimes,Probably
+R0525,21,Male,Computer Science,2nd Year,Bank Transfer,BEFTN/RTGS,Occasionally,Security,Very Easy,Neutral,Satisfied,Food and Drinks,"৳5,001–৳10,000",Yes,Never,Not Sure
+R0526,21,Male,English,4th Year,Cash,Cash,Occasionally,Personal Preference,Difficult,Not Concerned,Satisfied,Tuition/University Fees,"৳5,001–৳10,000",No,Never,Probably
+R0527,18,Female,Pharmacy,1st Year,Debit/Credit Card,Visa,Weekly,Security,Very Easy,Neutral,Very Satisfied,Other,"৳1,000–৳3,000",Yes,Never,Definitely
+R0528,22,Male,Pharmacy,3rd Year,Cash,Cash,Several Times a Week,No Transaction Fee,Very Easy,Very Concerned,Satisfied,Food and Drinks,"৳1,000–৳3,000",No,Rarely,Definitely
+R0529,21,Male,Accounting,1st Year,Cash,Cash,Weekly,Wide Acceptance,Very Easy,Neutral,Very Dissatisfied,Shopping,"৳3,001–৳5,000",No,Never,Probably
+R0530,20,Female,Pharmacy,1st Year,Mobile Wallet,Nagad,Daily,Convenience,Easy,Concerned,Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Never,Probably
+R0531,22,Male,English,4th Year,Bank Transfer,BEFTN/RTGS,Occasionally,Security,Easy,Concerned,Satisfied,Other,"৳3,001–৳5,000",Yes,Rarely,Definitely
+R0532,22,Male,Law,4th Year,Mobile Wallet,Upay,Weekly,Wide Acceptance,Easy,Neutral,Very Satisfied,Shopping,"৳5,001–৳10,000",Yes,Never,Not Sure
+R0533,21,Male,Business Administration,3rd Year,Mobile Wallet,Upay,Monthly,Cashback/Offers,Easy,Neutral,Very Satisfied,Shopping,"৳1,000–৳3,000",Yes,Rarely,Definitely
+R0534,18,Male,Pharmacy,2nd Year,Mobile Wallet,bKash,Several Times a Week,Wide Acceptance,Easy,Neutral,Very Satisfied,Tuition/University Fees,"Above ৳10,000",Yes,Never,Probably
+R0535,22,Female,Electrical Engineering,4th Year,Internet Banking,Bank App,Weekly,Convenience,Easy,Very Concerned,Satisfied,Utility Bills,"৳1,000–৳3,000",Yes,Rarely,Probably
+R0536,20,Male,Business Administration,2nd Year,Cash,Cash,Occasionally,No Internet Required,Easy,Not Concerned,Satisfied,Other,"Above ৳10,000",No,Sometimes,Definitely
+R0537,19,Female,Economics,3rd Year,Cash,Cash,Occasionally,No Internet Required,Easy,Concerned,Neutral,Transport,"৳5,001–৳10,000",No,Sometimes,Definitely
+R0538,18,Female,Business Administration,1st Year,Mobile Wallet,Rocket,Weekly,Wide Acceptance,Very Easy,Very Concerned,Neutral,Shopping,"Above ৳10,000",Yes,Rarely,Probably
+R0539,20,Female,English,2nd Year,Mobile Wallet,Nagad,Occasionally,Easy Transaction Records,Very Easy,Neutral,Satisfied,Other,"Below ৳1,000",Yes,Never,Probably
+R0540,18,Female,Economics,1st Year,Mobile Wallet,Rocket,Weekly,Easy Transaction Records,Easy,Very Concerned,Satisfied,Other,"৳1,000–৳3,000",Yes,Never,Probably
+R0541,18,Female,Economics,2nd Year,Bank Transfer,Bank App,Monthly,Direct Payment,Neutral,Neutral,Very Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Often,Probably
+R0542,18,Female,Electrical Engineering,1st Year,Cash,Cash,Weekly,No Internet Required,Very Difficult,Neutral,Dissatisfied,Utility Bills,"৳5,001–৳10,000",No,Rarely,Probably
+R0543,21,Female,Electrical Engineering,3rd Year,Bank Transfer,BEFTN/RTGS,Weekly,Security,Very Easy,Concerned,Satisfied,Transport,"৳5,001–৳10,000",Yes,Sometimes,Probably
+R0544,21,Female,Business Administration,3rd Year,Bank Transfer,BEFTN/RTGS,Several Times a Week,Security,Difficult,Concerned,Very Satisfied,Transport,"৳3,001–৳5,000",Yes,Rarely,Definitely
+R0545,22,Male,Electrical Engineering,4th Year,Cash,Cash,Daily,No Internet Required,Easy,Not Concerned,Very Satisfied,Shopping,"৳5,001–৳10,000",No,Rarely,Probably Not
+R0546,24,Male,Economics,4th Year,Mobile Wallet,Nagad,Several Times a Week,Wide Acceptance,Very Easy,Not Concerned,Neutral,Other,"৳5,001–৳10,000",Yes,Rarely,Definitely
+R0547,20,Female,Accounting,1st Year,Cash,Cash,Weekly,Wide Acceptance,Very Easy,Concerned,Satisfied,Shopping,"Below ৳1,000",No,Never,Definitely
+R0548,24,Female,Accounting,4th Year,Internet Banking,Bank App,Several Times a Week,Direct Payment,Very Easy,Not Concerned,Satisfied,Shopping,"৳5,001–৳10,000",Yes,Never,Probably
+R0549,22,Female,Computer Science,4th Year,Bank Transfer,Bank App,Monthly,Suitable for Large Payments,Very Easy,Not Concerned,Satisfied,Transport,"Below ৳1,000",Yes,Rarely,Definitely
+R0550,21,Female,Electrical Engineering,2nd Year,Debit/Credit Card,Mastercard,Occasionally,Online Payment,Easy,Concerned,Very Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Never,Probably
+R0551,23,Female,Law,3rd Year,Cash,Cash,Weekly,No Transaction Fee,Difficult,Not Concerned,Neutral,Tuition/University Fees,"৳3,001–৳5,000",No,Sometimes,Definitely
+R0552,22,Female,Business Administration,1st Year,Mobile Wallet,Upay,Monthly,Convenience,Neutral,Neutral,Very Satisfied,Transport,"৳3,001–৳5,000",Yes,Never,Definitely
+R0553,19,Female,Computer Science,1st Year,Mobile Wallet,Rocket,Monthly,Convenience,Neutral,Concerned,Satisfied,Food and Drinks,"৳5,001–৳10,000",Yes,Rarely,Probably
+R0554,18,Female,Electrical Engineering,2nd Year,Mobile Wallet,Upay,Weekly,Wide Acceptance,Neutral,Neutral,Neutral,Tuition/University Fees,"৳5,001–৳10,000",Yes,Rarely,Probably
+R0555,20,Female,Economics,2nd Year,Internet Banking,Bank App,Occasionally,Convenience,Easy,Neutral,Very Satisfied,Shopping,"Above ৳10,000",Yes,Never,Probably
+R0556,21,Male,Electrical Engineering,1st Year,Bank Transfer,Bank App,Occasionally,Direct Payment,Very Easy,Very Concerned,Neutral,Transport,"৳3,001–৳5,000",Yes,Never,Not Sure
+R0557,24,Female,Economics,4th Year,Bank Transfer,Bank App,Daily,Security,Easy,Concerned,Neutral,Shopping,"৳3,001–৳5,000",Yes,Rarely,Not Sure
+R0558,22,Female,Accounting,4th Year,Mobile Wallet,Upay,Weekly,Cashback/Offers,Easy,Neutral,Satisfied,Transport,"Above ৳10,000",Yes,Never,Probably
+R0559,21,Male,Computer Science,2nd Year,Cash,Cash,Occasionally,Wide Acceptance,Easy,Concerned,Satisfied,Other,"৳1,000–৳3,000",No,Rarely,Probably
+R0560,24,Male,Computer Science,4th Year,Mobile Wallet,Upay,Monthly,Wide Acceptance,Easy,Not Concerned,Very Satisfied,Shopping,"৳1,000–৳3,000",Yes,Never,Probably
+R0561,20,Male,Law,2nd Year,Mobile Wallet,Nagad,Several Times a Week,Easy Transaction Records,Easy,Concerned,Satisfied,Shopping,"৳1,000–৳3,000",Yes,Never,Probably
+R0562,20,Male,Computer Science,1st Year,Bank Transfer,Bank App,Weekly,Convenience,Very Easy,Very Concerned,Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Never,Definitely
+R0563,22,Female,Accounting,3rd Year,Bank Transfer,Bank App,Weekly,Suitable for Large Payments,Easy,Not Concerned,Satisfied,Utility Bills,"৳1,000–৳3,000",Yes,Often,Definitely
+R0564,19,Male,Electrical Engineering,1st Year,Bank Transfer,Bank App,Several Times a Week,Security,Easy,Concerned,Very Satisfied,Food and Drinks,"৳5,001–৳10,000",Yes,Never,Probably
+R0565,20,Male,Computer Science,3rd Year,Bank Transfer,BEFTN/RTGS,Monthly,Convenience,Very Difficult,Not Concerned,Neutral,Shopping,"৳1,000–৳3,000",Yes,Never,Probably
+R0566,25,Male,Computer Science,4th Year,Mobile Wallet,Rocket,Several Times a Week,Easy Transaction Records,Neutral,Neutral,Neutral,Food and Drinks,"Above ৳10,000",Yes,Never,Definitely
+R0567,18,Female,Pharmacy,1st Year,Mobile Wallet,Upay,Monthly,Easy Transaction Records,Easy,Neutral,Very Satisfied,Shopping,"৳1,000–৳3,000",Yes,Never,Definitely
+R0568,18,Female,English,1st Year,Mobile Wallet,Upay,Weekly,Speed,Easy,Neutral,Neutral,Transport,"Below ৳1,000",Yes,Sometimes,Definitely
+R0569,19,Male,English,1st Year,Bank Transfer,Bank App,Weekly,Security,Very Easy,Not Concerned,Very Satisfied,Other,"৳1,000–৳3,000",Yes,Sometimes,Definitely
+R0570,19,Female,Pharmacy,1st Year,Debit/Credit Card,Amex,Several Times a Week,Security,Easy,Not Concerned,Very Satisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Never,Definitely
+R0571,19,Male,English,1st Year,Mobile Wallet,Nagad,Weekly,Easy Transaction Records,Very Easy,Neutral,Satisfied,Transport,"৳1,000–৳3,000",Yes,Never,Probably
+R0572,21,Male,Pharmacy,3rd Year,Bank Transfer,BEFTN/RTGS,Occasionally,Convenience,Easy,Not Concerned,Neutral,Food and Drinks,"৳1,000–৳3,000",Yes,Never,Not Sure
+R0573,20,Female,Economics,1st Year,Cash,Cash,Monthly,Wide Acceptance,Very Easy,Not Concerned,Satisfied,Utility Bills,"৳1,000–৳3,000",No,Never,Probably Not
+R0574,23,Male,Economics,3rd Year,Mobile Wallet,bKash,Occasionally,Cashback/Offers,Very Difficult,Not Concerned,Satisfied,Other,"৳5,001–৳10,000",Yes,Sometimes,Definitely
+R0575,20,Female,Accounting,2nd Year,Cash,Cash,Occasionally,Wide Acceptance,Neutral,Neutral,Neutral,Utility Bills,"৳3,001–৳5,000",No,Never,Probably
+R0576,20,Male,Accounting,2nd Year,Mobile Wallet,Rocket,Monthly,Cashback/Offers,Very Easy,Very Concerned,Satisfied,Transport,"৳5,001–৳10,000",Yes,Never,Definitely
+R0577,23,Male,Economics,3rd Year,Cash,Cash,Daily,Wide Acceptance,Neutral,Concerned,Very Dissatisfied,Shopping,"Above ৳10,000",No,Never,Definitely
+R0578,21,Male,Business Administration,4th Year,Bank Transfer,Branch Counter,Monthly,Suitable for Large Payments,Easy,Concerned,Very Satisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Never,Probably Not
+R0579,18,Female,Business Administration,2nd Year,Debit/Credit Card,Mastercard,Weekly,Rewards,Easy,Very Concerned,Neutral,Food and Drinks,"৳5,001–৳10,000",Yes,Sometimes,Probably
+R0580,19,Female,English,2nd Year,Mobile Wallet,Upay,Monthly,Speed,Easy,Neutral,Satisfied,Food and Drinks,"Below ৳1,000",Yes,Never,Probably
+R0581,21,Female,English,3rd Year,Cash,Cash,Weekly,No Internet Required,Very Easy,Concerned,Satisfied,Tuition/University Fees,"৳3,001–৳5,000",No,Never,Probably
+R0582,20,Male,Business Administration,1st Year,Mobile Wallet,Rocket,Daily,Cashback/Offers,Very Easy,Neutral,Neutral,Shopping,"Above ৳10,000",Yes,Rarely,Not Sure
+R0583,18,Male,Business Administration,1st Year,Mobile Wallet,Nagad,Weekly,Easy Transaction Records,Easy,Concerned,Very Dissatisfied,Transport,"৳1,000–৳3,000",Yes,Rarely,Definitely
+R0584,18,Female,Economics,1st Year,Cash,Cash,Several Times a Week,Wide Acceptance,Neutral,Neutral,Satisfied,Transport,"Below ৳1,000",No,Never,Definitely
+R0585,18,Female,Computer Science,2nd Year,Mobile Wallet,bKash,Monthly,Cashback/Offers,Very Easy,Concerned,Very Satisfied,Transport,"৳3,001–৳5,000",Yes,Never,Definitely
+R0586,19,Male,Economics,3rd Year,Cash,Cash,Weekly,No Internet Required,Easy,Neutral,Neutral,Shopping,"Above ৳10,000",No,Rarely,Probably
+R0587,19,Female,Business Administration,3rd Year,Mobile Wallet,bKash,Occasionally,Wide Acceptance,Very Easy,Concerned,Very Satisfied,Transport,"Below ৳1,000",Yes,Rarely,Probably
+R0588,23,Male,Law,4th Year,Internet Banking,Bank App,Several Times a Week,Security,Very Difficult,Not Concerned,Satisfied,Shopping,"৳5,001–৳10,000",Yes,Never,Probably
+R0589,20,Male,Accounting,2nd Year,Mobile Wallet,Nagad,Weekly,Cashback/Offers,Very Easy,Neutral,Satisfied,Tuition/University Fees,"৳5,001–৳10,000",Yes,Rarely,Definitely
+R0590,21,Male,Computer Science,3rd Year,Cash,Cash,Several Times a Week,Wide Acceptance,Neutral,Very Concerned,Very Satisfied,Transport,"৳5,001–৳10,000",No,Never,Probably
+R0591,22,Female,Computer Science,3rd Year,Mobile Wallet,Nagad,Daily,Cashback/Offers,Easy,Neutral,Very Satisfied,Other,"৳1,000–৳3,000",Yes,Never,Definitely
+R0592,23,Male,Economics,4th Year,Bank Transfer,Bank App,Several Times a Week,Suitable for Large Payments,Very Easy,Concerned,Very Satisfied,Utility Bills,"Above ৳10,000",Yes,Rarely,Definitely
+R0593,23,Female,Pharmacy,4th Year,Cash,Cash,Daily,Personal Preference,Neutral,Neutral,Very Satisfied,Tuition/University Fees,"Above ৳10,000",No,Rarely,Definitely
+R0594,23,Female,Accounting,2nd Year,Mobile Wallet,Nagad,Several Times a Week,Wide Acceptance,Very Easy,Concerned,Very Satisfied,Shopping,"Below ৳1,000",Yes,Never,Definitely
+R0595,21,Male,Business Administration,2nd Year,Mobile Wallet,Nagad,Weekly,Easy Transaction Records,Very Easy,Not Concerned,Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Never,Probably
+R0596,18,Male,Business Administration,4th Year,Mobile Wallet,Rocket,Weekly,Cashback/Offers,Easy,Very Concerned,Satisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Never,Probably
+R0597,20,Female,Electrical Engineering,1st Year,Bank Transfer,Bank App,Daily,Direct Payment,Very Easy,Neutral,Very Satisfied,Shopping,"৳1,000–৳3,000",Yes,Rarely,Probably
+R0598,22,Male,Computer Science,3rd Year,Mobile Wallet,Nagad,Several Times a Week,Easy Transaction Records,Easy,Concerned,Neutral,Other,"৳1,000–৳3,000",Yes,Never,Definitely
+R0599,23,Male,Law,4th Year,Mobile Wallet,Rocket,Daily,Wide Acceptance,Difficult,Concerned,Dissatisfied,Other,"৳1,000–৳3,000",Yes,Often,Probably
+R0600,21,Male,Business Administration,4th Year,Bank Transfer,Branch Counter,Monthly,Convenience,Very Easy,Not Concerned,Neutral,Food and Drinks,"৳3,001–৳5,000",Yes,Rarely,Definitely
+R0601,18,Male,Economics,1st Year,Bank Transfer,Bank App,Several Times a Week,Direct Payment,Neutral,Concerned,Satisfied,Utility Bills,"৳1,000–৳3,000",Yes,Rarely,Definitely
+R0602,21,Male,Electrical Engineering,3rd Year,Debit/Credit Card,Amex,Monthly,Rewards,Easy,Not Concerned,Satisfied,Other,"৳3,001–৳5,000",Yes,Never,Not Sure
+R0603,21,Male,Computer Science,2nd Year,Mobile Wallet,Nagad,Weekly,Speed,Very Easy,Neutral,Satisfied,Transport,"৳3,001–৳5,000",Yes,Never,Probably
+R0604,20,Female,Computer Science,1st Year,Bank Transfer,Bank App,Monthly,Convenience,Easy,Neutral,Neutral,Tuition/University Fees,"৳1,000–৳3,000",Yes,Never,Not Sure
+R0605,19,Female,Electrical Engineering,4th Year,Debit/Credit Card,Amex,Monthly,Online Payment,Easy,Concerned,Satisfied,Shopping,"Below ৳1,000",Yes,Rarely,Probably
+R0606,20,Female,Computer Science,2nd Year,Debit/Credit Card,Mastercard,Monthly,Security,Very Easy,Neutral,Satisfied,Shopping,"৳3,001–৳5,000",Yes,Often,Probably
+R0607,23,Female,Law,3rd Year,Debit/Credit Card,Amex,Weekly,Rewards,Very Easy,Neutral,Dissatisfied,Shopping,"৳1,000–৳3,000",Yes,Never,Probably
+R0608,21,Female,Accounting,2nd Year,Mobile Wallet,bKash,Several Times a Week,Wide Acceptance,Easy,Concerned,Neutral,Food and Drinks,"Below ৳1,000",Yes,Never,Definitely
+R0609,24,Female,Economics,2nd Year,Debit/Credit Card,Mastercard,Daily,Convenience,Neutral,Not Concerned,Neutral,Tuition/University Fees,"৳1,000–৳3,000",Yes,Never,Not Sure
+R0610,21,Female,Economics,4th Year,Mobile Wallet,Rocket,Daily,Cashback/Offers,Easy,Neutral,Satisfied,Transport,"৳1,000–৳3,000",Yes,Rarely,Probably
+R0611,20,Female,Law,4th Year,Mobile Wallet,Rocket,Weekly,Wide Acceptance,Very Easy,Not Concerned,Very Satisfied,Tuition/University Fees,"৳5,001–৳10,000",Yes,Never,Not Sure
+R0612,20,Male,Business Administration,1st Year,Bank Transfer,BEFTN/RTGS,Occasionally,Security,Easy,Very Concerned,Neutral,Food and Drinks,"Below ৳1,000",Yes,Never,Definitely
+R0613,22,Female,Electrical Engineering,2nd Year,Mobile Wallet,Upay,Several Times a Week,Speed,Difficult,Neutral,Very Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Never,Not Sure
+R0614,18,Female,English,1st Year,Mobile Wallet,Nagad,Monthly,Easy Transaction Records,Difficult,Neutral,Satisfied,Transport,"৳5,001–৳10,000",Yes,Never,Definitely
+R0615,19,Male,Law,1st Year,Mobile Wallet,Nagad,Several Times a Week,Cashback/Offers,Neutral,Concerned,Very Satisfied,Other,"৳5,001–৳10,000",Yes,Never,Probably
+R0616,19,Female,Economics,1st Year,Mobile Wallet,bKash,Occasionally,Convenience,Very Easy,Concerned,Very Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Never,Definitely
+R0617,23,Female,Computer Science,4th Year,Debit/Credit Card,Amex,Monthly,Convenience,Easy,Concerned,Neutral,Tuition/University Fees,"Above ৳10,000",Yes,Rarely,Not Sure
+R0618,24,Female,Electrical Engineering,4th Year,Mobile Wallet,bKash,Daily,Wide Acceptance,Easy,Not Concerned,Neutral,Tuition/University Fees,"৳5,001–৳10,000",Yes,Sometimes,Probably
+R0619,23,Male,Accounting,2nd Year,Bank Transfer,Bank App,Monthly,Suitable for Large Payments,Very Easy,Concerned,Very Satisfied,Food and Drinks,"Below ৳1,000",Yes,Sometimes,Definitely
+R0620,18,Female,Business Administration,1st Year,Cash,Cash,Occasionally,Wide Acceptance,Very Easy,Very Concerned,Very Satisfied,Food and Drinks,"Above ৳10,000",No,Rarely,Not Sure
+R0621,19,Female,Electrical Engineering,1st Year,Mobile Wallet,Rocket,Several Times a Week,Easy Transaction Records,Easy,Very Concerned,Satisfied,Utility Bills,"৳5,001–৳10,000",Yes,Never,Not Sure
+R0622,18,Female,Electrical Engineering,1st Year,Mobile Wallet,bKash,Weekly,Convenience,Very Easy,Neutral,Very Satisfied,Tuition/University Fees,"৳5,001–৳10,000",Yes,Sometimes,Definitely
+R0623,23,Male,Electrical Engineering,4th Year,Bank Transfer,Branch Counter,Monthly,Direct Payment,Neutral,Very Concerned,Satisfied,Transport,"৳5,001–৳10,000",Yes,Rarely,Definitely
+R0624,18,Male,Computer Science,2nd Year,Mobile Wallet,Rocket,Weekly,Convenience,Easy,Very Concerned,Very Satisfied,Other,"Below ৳1,000",Yes,Never,Probably
+R0625,19,Female,English,1st Year,Debit/Credit Card,Mastercard,Monthly,Security,Very Easy,Very Concerned,Satisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Sometimes,Definitely
+R0626,23,Male,English,4th Year,Mobile Wallet,bKash,Several Times a Week,Wide Acceptance,Easy,Neutral,Very Satisfied,Food and Drinks,"Below ৳1,000",Yes,Rarely,Probably
+R0627,24,Male,Accounting,4th Year,Internet Banking,Bank App,Occasionally,Security,Easy,Not Concerned,Neutral,Other,"৳1,000–৳3,000",Yes,Rarely,Definitely
+R0628,20,Male,Electrical Engineering,2nd Year,Internet Banking,Bank Website,Daily,Convenience,Very Easy,Not Concerned,Very Satisfied,Other,"৳3,001–৳5,000",Yes,Never,Probably
+R0629,19,Male,Pharmacy,2nd Year,Mobile Wallet,bKash,Several Times a Week,Cashback/Offers,Very Easy,Very Concerned,Satisfied,Food and Drinks,"৳5,001–৳10,000",Yes,Never,Not Sure
+R0630,18,Male,Computer Science,1st Year,Bank Transfer,BEFTN/RTGS,Monthly,Suitable for Large Payments,Easy,Neutral,Satisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Sometimes,Probably
+R0631,22,Female,Accounting,3rd Year,Debit/Credit Card,Visa,Several Times a Week,Online Payment,Very Easy,Neutral,Satisfied,Utility Bills,"Below ৳1,000",Yes,Never,Definitely
+R0632,19,Male,Economics,1st Year,Bank Transfer,Bank App,Occasionally,Suitable for Large Payments,Very Easy,Very Concerned,Satisfied,Food and Drinks,"Above ৳10,000",Yes,Never,Not Sure
+R0633,19,Male,Law,1st Year,Internet Banking,Bank App,Several Times a Week,Direct Payment,Very Difficult,Not Concerned,Satisfied,Shopping,"৳1,000–৳3,000",Yes,Rarely,Probably
+R0634,23,Female,Economics,4th Year,Cash,Cash,Several Times a Week,Personal Preference,Easy,Not Concerned,Satisfied,Shopping,"Below ৳1,000",No,Rarely,Probably
+R0635,21,Female,Pharmacy,1st Year,Cash,Cash,Monthly,Personal Preference,Neutral,Concerned,Very Satisfied,Tuition/University Fees,"৳1,000–৳3,000",No,Never,Definitely
+R0636,21,Female,Law,1st Year,Bank Transfer,BEFTN/RTGS,Monthly,Security,Easy,Not Concerned,Satisfied,Utility Bills,"Below ৳1,000",Yes,Never,Probably
+R0637,18,Female,English,1st Year,Bank Transfer,Bank App,Several Times a Week,Suitable for Large Payments,Very Easy,Neutral,Neutral,Shopping,"৳3,001–৳5,000",Yes,Sometimes,Not Sure
+R0638,18,Female,English,1st Year,Mobile Wallet,Rocket,Daily,Convenience,Easy,Concerned,Very Satisfied,Utility Bills,"৳5,001–৳10,000",Yes,Rarely,Probably
+R0639,20,Female,Business Administration,1st Year,Cash,Cash,Weekly,Wide Acceptance,Easy,Concerned,Dissatisfied,Transport,"৳3,001–৳5,000",No,Never,Probably
+R0640,23,Female,Accounting,4th Year,Mobile Wallet,Rocket,Several Times a Week,Speed,Very Easy,Neutral,Very Dissatisfied,Tuition/University Fees,"৳5,001–৳10,000",Yes,Never,Probably
+R0641,22,Female,Electrical Engineering,4th Year,Debit/Credit Card,Amex,Occasionally,Convenience,Easy,Neutral,Very Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Rarely,Definitely
+R0642,24,Female,Computer Science,4th Year,Mobile Wallet,Rocket,Occasionally,Easy Transaction Records,Easy,Concerned,Satisfied,Shopping,"Below ৳1,000",Yes,Never,Probably
+R0643,22,Female,Accounting,2nd Year,Cash,Cash,Weekly,No Internet Required,Very Difficult,Neutral,Dissatisfied,Tuition/University Fees,"৳1,000–৳3,000",No,Never,Probably
+R0644,22,Male,Business Administration,4th Year,Bank Transfer,Branch Counter,Occasionally,Security,Neutral,Neutral,Satisfied,Shopping,"Above ৳10,000",Yes,Never,Not Sure
+R0645,22,Male,Accounting,4th Year,Bank Transfer,Branch Counter,Several Times a Week,Convenience,Very Easy,Not Concerned,Neutral,Food and Drinks,"৳3,001–৳5,000",Yes,Never,Definitely
+R0646,22,Male,Economics,2nd Year,Bank Transfer,Bank App,Weekly,Suitable for Large Payments,Very Easy,Concerned,Very Satisfied,Transport,"Below ৳1,000",Yes,Never,Definitely
+R0647,22,Prefer not to say,Law,3rd Year,Mobile Wallet,bKash,Several Times a Week,Wide Acceptance,Easy,Concerned,Satisfied,Utility Bills,"Below ৳1,000",Yes,Never,Definitely
+R0648,20,Male,Computer Science,3rd Year,Debit/Credit Card,Amex,Daily,Convenience,Very Easy,Concerned,Neutral,Other,"৳3,001–৳5,000",Yes,Rarely,Probably Not
+R0649,18,Male,Electrical Engineering,1st Year,Mobile Wallet,Upay,Daily,Easy Transaction Records,Difficult,Not Concerned,Satisfied,Shopping,"৳5,001–৳10,000",Yes,Never,Definitely
+R0650,19,Male,Business Administration,3rd Year,Bank Transfer,Bank App,Daily,Convenience,Very Difficult,Neutral,Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Never,Definitely
+R0651,21,Female,Electrical Engineering,3rd Year,Cash,Cash,Daily,No Internet Required,Easy,Very Concerned,Very Satisfied,Other,"৳5,001–৳10,000",No,Never,Definitely
+R0652,19,Male,Law,2nd Year,Mobile Wallet,Upay,Occasionally,Cashback/Offers,Very Easy,Very Concerned,Very Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Rarely,Not Sure
+R0653,20,Female,Computer Science,3rd Year,Mobile Wallet,bKash,Daily,Speed,Easy,Concerned,Neutral,Tuition/University Fees,"৳1,000–৳3,000",Yes,Never,Not Sure
+R0654,18,Female,Computer Science,2nd Year,Bank Transfer,Branch Counter,Occasionally,Suitable for Large Payments,Neutral,Concerned,Satisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Sometimes,Probably
+R0655,19,Female,Law,1st Year,Bank Transfer,Branch Counter,Occasionally,Convenience,Easy,Concerned,Very Satisfied,Shopping,"৳3,001–৳5,000",Yes,Never,Probably
+R0656,18,Male,Accounting,2nd Year,Mobile Wallet,Nagad,Weekly,Speed,Neutral,Neutral,Dissatisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Rarely,Probably
+R0657,18,Female,Law,1st Year,Debit/Credit Card,Amex,Weekly,Online Payment,Neutral,Neutral,Very Satisfied,Shopping,"Above ৳10,000",Yes,Rarely,Definitely
+R0658,19,Male,Law,2nd Year,Cash,Cash,Monthly,No Internet Required,Very Easy,Concerned,Neutral,Shopping,"৳1,000–৳3,000",No,Never,Probably
+R0659,20,Female,Pharmacy,1st Year,Debit/Credit Card,Amex,Several Times a Week,Online Payment,Easy,Neutral,Satisfied,Shopping,"৳1,000–৳3,000",Yes,Rarely,Definitely
+R0660,19,Female,Law,1st Year,Cash,Cash,Several Times a Week,No Internet Required,Easy,Neutral,Dissatisfied,Food and Drinks,"৳1,000–৳3,000",No,Rarely,Probably Not
+R0661,20,Male,Economics,1st Year,Bank Transfer,Bank App,Daily,Convenience,Difficult,Neutral,Neutral,Food and Drinks,"৳5,001–৳10,000",Yes,Rarely,Definitely
+R0662,19,Female,English,1st Year,Cash,Cash,Several Times a Week,Wide Acceptance,Neutral,Neutral,Very Satisfied,Food and Drinks,"৳3,001–৳5,000",No,Rarely,Probably
+R0663,20,Male,Economics,3rd Year,Internet Banking,Bank Website,Weekly,Convenience,Very Easy,Not Concerned,Dissatisfied,Other,"৳3,001–৳5,000",Yes,Rarely,Probably
+R0664,22,Female,Accounting,4th Year,Bank Transfer,BEFTN/RTGS,Several Times a Week,Direct Payment,Easy,Neutral,Satisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Often,Probably
+R0665,18,Male,Pharmacy,1st Year,Debit/Credit Card,Mastercard,Monthly,Rewards,Easy,Concerned,Very Satisfied,Utility Bills,"৳3,001–৳5,000",Yes,Sometimes,Definitely
+R0666,20,Female,Business Administration,2nd Year,Mobile Wallet,Upay,Monthly,Convenience,Difficult,Not Concerned,Very Satisfied,Shopping,"৳1,000–৳3,000",Yes,Sometimes,Probably Not
+R0667,24,Female,Accounting,4th Year,Debit/Credit Card,Mastercard,Weekly,Rewards,Neutral,Neutral,Satisfied,Shopping,"Below ৳1,000",Yes,Rarely,Definitely
+R0668,21,Female,Law,2nd Year,Debit/Credit Card,Mastercard,Monthly,Security,Neutral,Neutral,Satisfied,Food and Drinks,"৳5,001–৳10,000",Yes,Rarely,Definitely
+R0669,22,Male,Pharmacy,3rd Year,Cash,Cash,Monthly,No Internet Required,Very Easy,Not Concerned,Satisfied,Food and Drinks,"৳3,001–৳5,000",No,Rarely,Probably
+R0670,21,Female,Accounting,3rd Year,Internet Banking,Bank App,Monthly,Suitable for Large Payments,Easy,Not Concerned,Satisfied,Shopping,"৳1,000–৳3,000",Yes,Never,Probably
+R0671,21,Male,Pharmacy,3rd Year,Cash,Cash,Occasionally,No Internet Required,Neutral,Neutral,Very Satisfied,Food and Drinks,"৳1,000–৳3,000",No,Never,Definitely
+R0672,22,Female,Electrical Engineering,4th Year,Mobile Wallet,bKash,Several Times a Week,Speed,Easy,Concerned,Dissatisfied,Other,"৳1,000–৳3,000",Yes,Rarely,Definitely
+R0673,18,Female,Electrical Engineering,1st Year,Bank Transfer,BEFTN/RTGS,Weekly,Suitable for Large Payments,Difficult,Neutral,Satisfied,Transport,"Above ৳10,000",Yes,Never,Probably
+R0674,18,Female,Economics,1st Year,Bank Transfer,Branch Counter,Weekly,Suitable for Large Payments,Very Easy,Not Concerned,Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Never,Probably
+R0675,21,Male,Computer Science,4th Year,Mobile Wallet,Nagad,Daily,Cashback/Offers,Neutral,Concerned,Satisfied,Tuition/University Fees,"৳5,001–৳10,000",Yes,Never,Definitely
+R0676,22,Female,Business Administration,3rd Year,Cash,Cash,Monthly,Personal Preference,Neutral,Concerned,Satisfied,Transport,"৳3,001–৳5,000",No,Never,Probably
+R0677,19,Male,Computer Science,2nd Year,Internet Banking,Bank App,Daily,Security,Difficult,Very Concerned,Satisfied,Transport,"৳5,001–৳10,000",Yes,Sometimes,Definitely
+R0678,23,Male,Computer Science,4th Year,Mobile Wallet,Rocket,Several Times a Week,Easy Transaction Records,Neutral,Neutral,Very Satisfied,Shopping,"৳1,000–৳3,000",Yes,Rarely,Definitely
+R0679,20,Male,Business Administration,4th Year,Mobile Wallet,Nagad,Monthly,Easy Transaction Records,Easy,Not Concerned,Satisfied,Other,"Below ৳1,000",Yes,Never,Not Sure
+R0680,22,Female,Business Administration,4th Year,Internet Banking,Bank Website,Occasionally,Convenience,Easy,Concerned,Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Never,Probably
+R0681,18,Female,Accounting,1st Year,Mobile Wallet,Rocket,Monthly,Easy Transaction Records,Very Easy,Not Concerned,Dissatisfied,Utility Bills,"৳3,001–৳5,000",Yes,Often,Definitely
+R0682,21,Female,Computer Science,2nd Year,Mobile Wallet,Upay,Occasionally,Easy Transaction Records,Very Easy,Neutral,Very Satisfied,Shopping,"Above ৳10,000",Yes,Never,Definitely
+R0683,25,Male,Electrical Engineering,4th Year,Mobile Wallet,bKash,Weekly,Convenience,Easy,Neutral,Satisfied,Transport,"৳5,001–৳10,000",Yes,Often,Definitely
+R0684,18,Female,Economics,2nd Year,Cash,Cash,Weekly,No Internet Required,Easy,Not Concerned,Satisfied,Food and Drinks,"৳3,001–৳5,000",No,Rarely,Probably
+R0685,21,Female,Economics,3rd Year,Mobile Wallet,Upay,Several Times a Week,Speed,Easy,Not Concerned,Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Rarely,Probably
+R0686,21,Female,Electrical Engineering,4th Year,Debit/Credit Card,Amex,Daily,Online Payment,Easy,Not Concerned,Satisfied,Transport,"৳3,001–৳5,000",Yes,Rarely,Probably
+R0687,22,Female,Electrical Engineering,3rd Year,Mobile Wallet,Nagad,Several Times a Week,Easy Transaction Records,Easy,Neutral,Dissatisfied,Transport,"৳1,000–৳3,000",Yes,Rarely,Probably
+R0688,22,Male,Computer Science,2nd Year,Mobile Wallet,Rocket,Several Times a Week,Wide Acceptance,Very Easy,Concerned,Very Satisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Rarely,Definitely
+R0689,20,Male,Economics,3rd Year,Debit/Credit Card,Amex,Occasionally,Online Payment,Easy,Not Concerned,Satisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Sometimes,Not Sure
+R0690,23,Female,Law,4th Year,Cash,Cash,Daily,Personal Preference,Very Easy,Neutral,Satisfied,Transport,"৳3,001–৳5,000",No,Rarely,Probably
+R0691,20,Male,Business Administration,2nd Year,Mobile Wallet,Nagad,Weekly,Cashback/Offers,Easy,Not Concerned,Very Satisfied,Transport,"৳1,000–৳3,000",Yes,Rarely,Definitely
+R0692,19,Female,Economics,2nd Year,Mobile Wallet,bKash,Occasionally,Convenience,Neutral,Concerned,Dissatisfied,Transport,"Below ৳1,000",Yes,Never,Definitely
+R0693,20,Male,Electrical Engineering,3rd Year,Mobile Wallet,Upay,Occasionally,Convenience,Very Easy,Neutral,Satisfied,Other,"৳1,000–৳3,000",Yes,Never,Definitely
+R0694,21,Male,Computer Science,1st Year,Bank Transfer,Branch Counter,Daily,Convenience,Neutral,Not Concerned,Very Satisfied,Utility Bills,"৳1,000–৳3,000",Yes,Never,Probably
+R0695,21,Female,Electrical Engineering,2nd Year,Bank Transfer,Bank App,Monthly,Suitable for Large Payments,Difficult,Very Concerned,Very Satisfied,Shopping,"৳1,000–৳3,000",Yes,Never,Probably
+R0696,20,Female,Electrical Engineering,2nd Year,Debit/Credit Card,Mastercard,Occasionally,Security,Easy,Neutral,Neutral,Utility Bills,"৳1,000–৳3,000",Yes,Sometimes,Not Sure
+R0697,22,Female,Electrical Engineering,4th Year,Mobile Wallet,bKash,Several Times a Week,Cashback/Offers,Easy,Very Concerned,Dissatisfied,Transport,"৳5,001–৳10,000",Yes,Never,Probably Not
+R0698,20,Female,Economics,3rd Year,Debit/Credit Card,Amex,Several Times a Week,Convenience,Easy,Concerned,Very Dissatisfied,Shopping,"Above ৳10,000",Yes,Sometimes,Definitely
+R0699,23,Female,English,4th Year,Mobile Wallet,Nagad,Monthly,Convenience,Very Easy,Concerned,Neutral,Food and Drinks,"৳1,000–৳3,000",Yes,Never,Not Sure
+R0700,22,Male,English,1st Year,Mobile Wallet,Upay,Monthly,Speed,Easy,Neutral,Satisfied,Shopping,"৳1,000–৳3,000",Yes,Never,Definitely
+R0701,19,Female,Computer Science,1st Year,Mobile Wallet,Nagad,Occasionally,Wide Acceptance,Very Easy,Neutral,Satisfied,Shopping,"Below ৳1,000",Yes,Never,Probably
+R0702,21,Male,Business Administration,4th Year,Mobile Wallet,Rocket,Weekly,Convenience,Difficult,Neutral,Very Satisfied,Food and Drinks,"৳5,001–৳10,000",Yes,Sometimes,Probably
+R0703,22,Female,Pharmacy,3rd Year,Mobile Wallet,Rocket,Daily,Easy Transaction Records,Very Easy,Neutral,Satisfied,Transport,"৳1,000–৳3,000",Yes,Sometimes,Probably
+R0704,23,Male,Computer Science,4th Year,Mobile Wallet,Nagad,Occasionally,Cashback/Offers,Neutral,Neutral,Satisfied,Transport,"Below ৳1,000",Yes,Rarely,Probably
+R0705,21,Male,Accounting,2nd Year,Mobile Wallet,Nagad,Several Times a Week,Speed,Very Easy,Concerned,Very Satisfied,Utility Bills,"৳5,001–৳10,000",Yes,Sometimes,Probably
+R0706,18,Female,Accounting,1st Year,Internet Banking,Bank App,Monthly,Security,Difficult,Neutral,Very Satisfied,Shopping,"৳3,001–৳5,000",Yes,Rarely,Not Sure
+R0707,21,Male,Computer Science,3rd Year,Cash,Cash,Occasionally,No Internet Required,Very Easy,Not Concerned,Dissatisfied,Other,"Above ৳10,000",No,Sometimes,Definitely
+R0708,18,Female,Economics,1st Year,Debit/Credit Card,Amex,Weekly,Online Payment,Easy,Neutral,Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Sometimes,Not Sure
+R0709,22,Male,Computer Science,2nd Year,Mobile Wallet,Nagad,Weekly,Convenience,Very Easy,Not Concerned,Very Satisfied,Other,"৳1,000–৳3,000",Yes,Sometimes,Probably
+R0710,21,Female,Computer Science,2nd Year,Mobile Wallet,Rocket,Several Times a Week,Convenience,Easy,Neutral,Very Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Rarely,Not Sure
+R0711,21,Female,Business Administration,3rd Year,Bank Transfer,BEFTN/RTGS,Daily,Suitable for Large Payments,Neutral,Not Concerned,Satisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Never,Probably
+R0712,19,Male,Pharmacy,3rd Year,Mobile Wallet,Nagad,Daily,Convenience,Easy,Neutral,Very Satisfied,Food and Drinks,"Above ৳10,000",Yes,Rarely,Probably
+R0713,24,Male,Business Administration,3rd Year,Mobile Wallet,Upay,Monthly,Wide Acceptance,Very Easy,Not Concerned,Satisfied,Tuition/University Fees,"৳5,001–৳10,000",Yes,Sometimes,Definitely
+R0714,20,Female,Law,2nd Year,Mobile Wallet,Nagad,Several Times a Week,Convenience,Easy,Neutral,Very Dissatisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Never,Definitely
+R0715,23,Female,Business Administration,4th Year,Mobile Wallet,Nagad,Weekly,Wide Acceptance,Neutral,Neutral,Neutral,Shopping,"৳3,001–৳5,000",Yes,Rarely,Probably
+R0716,19,Female,Computer Science,4th Year,Bank Transfer,BEFTN/RTGS,Weekly,Direct Payment,Easy,Concerned,Neutral,Tuition/University Fees,"Below ৳1,000",Yes,Rarely,Definitely
+R0717,20,Female,Electrical Engineering,2nd Year,Cash,Cash,Occasionally,Wide Acceptance,Neutral,Not Concerned,Very Dissatisfied,Shopping,"৳1,000–৳3,000",No,Never,Not Sure
+R0718,21,Female,English,2nd Year,Mobile Wallet,Rocket,Weekly,Wide Acceptance,Neutral,Concerned,Very Satisfied,Transport,"৳3,001–৳5,000",Yes,Never,Probably
+R0719,18,Female,English,1st Year,Cash,Cash,Weekly,Personal Preference,Neutral,Not Concerned,Satisfied,Food and Drinks,"Above ৳10,000",No,Sometimes,Probably
+R0720,21,Female,Business Administration,3rd Year,Debit/Credit Card,Visa,Monthly,Rewards,Easy,Not Concerned,Neutral,Other,"৳5,001–৳10,000",Yes,Rarely,Definitely
+R0721,23,Female,Law,3rd Year,Bank Transfer,Bank App,Several Times a Week,Direct Payment,Easy,Neutral,Neutral,Food and Drinks,"৳5,001–৳10,000",Yes,Never,Probably
+R0722,18,Female,English,1st Year,Bank Transfer,Bank App,Monthly,Convenience,Easy,Concerned,Satisfied,Shopping,"৳3,001–৳5,000",Yes,Rarely,Not Sure
+R0723,19,Male,Pharmacy,1st Year,Mobile Wallet,Rocket,Daily,Convenience,Easy,Not Concerned,Satisfied,Other,"৳1,000–৳3,000",Yes,Sometimes,Definitely
+R0724,19,Male,Pharmacy,1st Year,Cash,Cash,Daily,No Transaction Fee,Easy,Neutral,Satisfied,Tuition/University Fees,"৳1,000–৳3,000",No,Never,Definitely
+R0725,19,Male,Electrical Engineering,2nd Year,Mobile Wallet,bKash,Occasionally,Cashback/Offers,Easy,Neutral,Satisfied,Utility Bills,"Below ৳1,000",Yes,Rarely,Definitely
+R0726,20,Male,Electrical Engineering,3rd Year,Mobile Wallet,Upay,Several Times a Week,Wide Acceptance,Very Easy,Not Concerned,Dissatisfied,Other,"৳1,000–৳3,000",Yes,Sometimes,Probably
+R0727,18,Female,Pharmacy,1st Year,Debit/Credit Card,Amex,Weekly,Convenience,Difficult,Very Concerned,Very Satisfied,Transport,"৳1,000–৳3,000",Yes,Never,Not Sure
+R0728,21,Male,English,4th Year,Internet Banking,Bank App,Several Times a Week,Security,Easy,Neutral,Dissatisfied,Other,"৳3,001–৳5,000",Yes,Never,Not Sure
+R0729,19,Male,Economics,1st Year,Debit/Credit Card,Visa,Several Times a Week,Security,Very Easy,Neutral,Very Satisfied,Other,"৳3,001–৳5,000",Yes,Rarely,Not Sure
+R0730,19,Male,Economics,1st Year,Bank Transfer,Branch Counter,Occasionally,Security,Neutral,Concerned,Very Satisfied,Food and Drinks,"৳5,001–৳10,000",Yes,Never,Probably
+R0731,20,Female,Economics,4th Year,Cash,Cash,Occasionally,Personal Preference,Easy,Not Concerned,Satisfied,Utility Bills,"৳1,000–৳3,000",No,Sometimes,Definitely
+R0732,20,Male,Economics,3rd Year,Cash,Cash,Weekly,No Transaction Fee,Difficult,Neutral,Very Satisfied,Food and Drinks,"Above ৳10,000",No,Never,Definitely
+R0733,22,Male,Economics,4th Year,Bank Transfer,BEFTN/RTGS,Several Times a Week,Security,Very Easy,Very Concerned,Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Never,Not Sure
+R0734,24,Female,Business Administration,4th Year,Mobile Wallet,Upay,Occasionally,Cashback/Offers,Easy,Concerned,Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Never,Probably
+R0735,24,Male,Business Administration,4th Year,Mobile Wallet,Nagad,Monthly,Wide Acceptance,Very Easy,Not Concerned,Satisfied,Transport,"Below ৳1,000",Yes,Never,Not Sure
+R0736,21,Female,Computer Science,3rd Year,Debit/Credit Card,Mastercard,Daily,Convenience,Easy,Concerned,Neutral,Food and Drinks,"৳1,000–৳3,000",Yes,Sometimes,Probably
+R0737,21,Female,Accounting,3rd Year,Mobile Wallet,Nagad,Monthly,Speed,Very Easy,Neutral,Satisfied,Tuition/University Fees,"৳3,001–৳5,000",Yes,Rarely,Definitely
+R0738,18,Female,English,1st Year,Mobile Wallet,Upay,Weekly,Easy Transaction Records,Very Easy,Concerned,Neutral,Food and Drinks,"৳1,000–৳3,000",Yes,Rarely,Definitely
+R0739,20,Male,Pharmacy,2nd Year,Bank Transfer,Branch Counter,Daily,Direct Payment,Easy,Very Concerned,Satisfied,Shopping,"৳5,001–৳10,000",Yes,Rarely,Probably
+R0740,18,Female,Accounting,2nd Year,Debit/Credit Card,Amex,Several Times a Week,Online Payment,Very Easy,Not Concerned,Neutral,Shopping,"৳1,000–৳3,000",Yes,Sometimes,Definitely
+R0741,18,Female,Electrical Engineering,1st Year,Internet Banking,Bank App,Weekly,Security,Easy,Neutral,Very Satisfied,Transport,"Below ৳1,000",Yes,Rarely,Probably
+R0742,19,Female,Computer Science,3rd Year,Mobile Wallet,bKash,Weekly,Easy Transaction Records,Easy,Neutral,Satisfied,Transport,"৳5,001–৳10,000",Yes,Rarely,Definitely
+R0743,18,Female,English,1st Year,Debit/Credit Card,Mastercard,Occasionally,Rewards,Difficult,Not Concerned,Neutral,Food and Drinks,"৳5,001–৳10,000",Yes,Sometimes,Not Sure
+R0744,21,Male,Business Administration,3rd Year,Debit/Credit Card,Amex,Weekly,Online Payment,Easy,Neutral,Satisfied,Shopping,"Below ৳1,000",Yes,Never,Definitely
+R0745,22,Female,Economics,4th Year,Bank Transfer,Bank App,Several Times a Week,Suitable for Large Payments,Very Easy,Concerned,Neutral,Transport,"৳1,000–৳3,000",Yes,Sometimes,Definitely
+R0746,22,Male,Economics,2nd Year,Bank Transfer,Branch Counter,Occasionally,Convenience,Very Easy,Neutral,Satisfied,Transport,"৳3,001–৳5,000",Yes,Rarely,Probably
+R0747,21,Male,Electrical Engineering,3rd Year,Debit/Credit Card,Mastercard,Weekly,Convenience,Neutral,Neutral,Satisfied,Transport,"৳5,001–৳10,000",Yes,Never,Probably Not
+R0748,18,Male,Business Administration,1st Year,Internet Banking,Bank App,Weekly,Direct Payment,Neutral,Neutral,Neutral,Other,"Below ৳1,000",Yes,Never,Definitely
+R0749,21,Female,Economics,2nd Year,Mobile Wallet,Nagad,Several Times a Week,Wide Acceptance,Easy,Not Concerned,Satisfied,Shopping,"Above ৳10,000",Yes,Never,Definitely
+R0750,18,Female,Law,1st Year,Mobile Wallet,Upay,Monthly,Wide Acceptance,Easy,Not Concerned,Satisfied,Transport,"Above ৳10,000",Yes,Never,Probably
+R0751,21,Female,English,1st Year,Mobile Wallet,Rocket,Monthly,Convenience,Easy,Neutral,Satisfied,Shopping,"৳1,000–৳3,000",Yes,Rarely,Probably
+R0752,18,Female,Business Administration,1st Year,Mobile Wallet,Upay,Weekly,Easy Transaction Records,Very Difficult,Concerned,Neutral,Shopping,"৳3,001–৳5,000",Yes,Never,Definitely
+R0753,21,Female,Electrical Engineering,2nd Year,Cash,Cash,Several Times a Week,Wide Acceptance,Very Difficult,Neutral,Neutral,Food and Drinks,"৳5,001–৳10,000",No,Never,Definitely
+R0754,22,Male,Accounting,3rd Year,Mobile Wallet,Nagad,Weekly,Wide Acceptance,Neutral,Neutral,Satisfied,Shopping,"৳1,000–৳3,000",Yes,Never,Probably
+R0755,20,Female,Business Administration,3rd Year,Bank Transfer,Bank App,Monthly,Direct Payment,Easy,Concerned,Dissatisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Sometimes,Not Sure
+R0756,21,Female,Business Administration,4th Year,Debit/Credit Card,Visa,Monthly,Convenience,Very Easy,Neutral,Satisfied,Shopping,"Above ৳10,000",Yes,Rarely,Definitely
+R0757,20,Female,Electrical Engineering,4th Year,Mobile Wallet,bKash,Occasionally,Speed,Easy,Not Concerned,Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Never,Not Sure
+R0758,21,Female,Electrical Engineering,3rd Year,Bank Transfer,BEFTN/RTGS,Weekly,Direct Payment,Easy,Neutral,Neutral,Food and Drinks,"৳3,001–৳5,000",Yes,Rarely,Definitely
+R0759,22,Male,Law,3rd Year,Bank Transfer,BEFTN/RTGS,Monthly,Suitable for Large Payments,Easy,Neutral,Satisfied,Shopping,"৳1,000–৳3,000",Yes,Rarely,Not Sure
+R0760,20,Female,Electrical Engineering,3rd Year,Mobile Wallet,Upay,Weekly,Convenience,Easy,Concerned,Neutral,Shopping,"৳5,001–৳10,000",Yes,Sometimes,Probably
+R0761,20,Female,Law,1st Year,Mobile Wallet,bKash,Monthly,Convenience,Very Easy,Not Concerned,Satisfied,Other,"Below ৳1,000",Yes,Sometimes,Probably
+R0762,22,Male,Law,3rd Year,Cash,Cash,Weekly,Wide Acceptance,Easy,Concerned,Neutral,Other,"Below ৳1,000",No,Sometimes,Definitely
+R0763,20,Female,Economics,3rd Year,Bank Transfer,BEFTN/RTGS,Weekly,Direct Payment,Very Easy,Concerned,Dissatisfied,Shopping,"৳1,000–৳3,000",Yes,Never,Probably
+R0764,23,Male,Economics,4th Year,Mobile Wallet,Upay,Weekly,Speed,Easy,Neutral,Dissatisfied,Shopping,"৳1,000–৳3,000",Yes,Sometimes,Probably
+R0765,20,Female,Pharmacy,1st Year,Mobile Wallet,Upay,Weekly,Wide Acceptance,Very Easy,Neutral,Neutral,Utility Bills,"৳3,001–৳5,000",Yes,Rarely,Definitely
+R0766,22,Male,Computer Science,4th Year,Mobile Wallet,bKash,Several Times a Week,Speed,Very Easy,Concerned,Neutral,Shopping,"Below ৳1,000",Yes,Sometimes,Definitely
+R0767,20,Female,Accounting,1st Year,Mobile Wallet,Upay,Occasionally,Speed,Neutral,Not Concerned,Satisfied,Food and Drinks,"৳1,000–৳3,000",Yes,Sometimes,Probably
+R0768,19,Female,Pharmacy,1st Year,Debit/Credit Card,Mastercard,Several Times a Week,Online Payment,Neutral,Neutral,Neutral,Shopping,"৳3,001–৳5,000",Yes,Sometimes,Definitely
+R0769,20,Male,Business Administration,3rd Year,Mobile Wallet,Upay,Occasionally,Speed,Neutral,Concerned,Dissatisfied,Transport,"৳1,000–৳3,000",Yes,Rarely,Probably
+R0770,19,Female,Economics,2nd Year,Debit/Credit Card,Amex,Monthly,Online Payment,Easy,Concerned,Satisfied,Shopping,"৳3,001–৳5,000",Yes,Never,Probably
+R0771,20,Male,Law,2nd Year,Mobile Wallet,Upay,Monthly,Easy Transaction Records,Easy,Concerned,Very Satisfied,Shopping,"৳5,001–৳10,000",Yes,Never,Not Sure
+R0772,21,Male,Electrical Engineering,2nd Year,Bank Transfer,BEFTN/RTGS,Weekly,Direct Payment,Very Easy,Neutral,Very Satisfied,Other,"Below ৳1,000",Yes,Often,Not Sure
+R0773,19,Female,Economics,1st Year,Mobile Wallet,bKash,Monthly,Wide Acceptance,Very Easy,Concerned,Satisfied,Tuition/University Fees,"৳5,001–৳10,000",Yes,Sometimes,Probably Not
+R0774,21,Female,Computer Science,4th Year,Mobile Wallet,Nagad,Monthly,Easy Transaction Records,Difficult,Concerned,Very Satisfied,Food and Drinks,"৳5,001–৳10,000",Yes,Never,Probably
+R0775,22,Male,Accounting,4th Year,Cash,Cash,Weekly,No Internet Required,Easy,Neutral,Neutral,Tuition/University Fees,"৳1,000–৳3,000",No,Rarely,Not Sure
+R0776,18,Female,Economics,2nd Year,Mobile Wallet,Upay,Daily,Wide Acceptance,Easy,Concerned,Very Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Rarely,Not Sure
+R0777,22,Male,English,2nd Year,Internet Banking,Bank App,Weekly,Suitable for Large Payments,Easy,Not Concerned,Very Satisfied,Food and Drinks,"৳3,001–৳5,000",Yes,Rarely,Probably
+R0778,23,Female,Economics,3rd Year,Mobile Wallet,Nagad,Several Times a Week,Easy Transaction Records,Neutral,Not Concerned,Satisfied,Transport,"৳3,001–৳5,000",Yes,Never,Definitely
+R0779,22,Female,Electrical Engineering,2nd Year,Cash,Cash,Occasionally,Wide Acceptance,Easy,Neutral,Satisfied,Transport,"৳1,000–৳3,000",No,Never,Not Sure
+R0780,22,Female,Pharmacy,3rd Year,Internet Banking,Bank App,Several Times a Week,Direct Payment,Easy,Very Concerned,Very Satisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Often,Not Sure
+R0781,21,Male,Economics,4th Year,Bank Transfer,Branch Counter,Monthly,Direct Payment,Easy,Very Concerned,Satisfied,Transport,"Above ৳10,000",Yes,Sometimes,Probably
+R0782,22,Male,English,4th Year,Bank Transfer,BEFTN/RTGS,Several Times a Week,Suitable for Large Payments,Very Easy,Neutral,Very Satisfied,Other,"৳1,000–৳3,000",Yes,Never,Probably
+R0783,20,Male,Electrical Engineering,3rd Year,Bank Transfer,Branch Counter,Occasionally,Convenience,Easy,Concerned,Very Satisfied,Other,"৳1,000–৳3,000",Yes,Never,Probably
+R0784,23,Male,Economics,4th Year,Mobile Wallet,Nagad,Occasionally,Speed,Easy,Neutral,Very Satisfied,Shopping,"৳3,001–৳5,000",Yes,Never,Probably
+R0785,21,Male,Accounting,1st Year,Debit/Credit Card,Visa,Weekly,Convenience,Neutral,Neutral,Satisfied,Shopping,"৳3,001–৳5,000",Yes,Rarely,Probably Not
+R0786,19,Female,Electrical Engineering,4th Year,Cash,Cash,Occasionally,Wide Acceptance,Easy,Neutral,Neutral,Shopping,"৳5,001–৳10,000",No,Rarely,Probably
+R0787,20,Male,Electrical Engineering,1st Year,Cash,Cash,Weekly,Personal Preference,Easy,Concerned,Very Satisfied,Shopping,"৳3,001–৳5,000",No,Sometimes,Definitely
+R0788,20,Female,Pharmacy,2nd Year,Debit/Credit Card,Mastercard,Daily,Convenience,Easy,Concerned,Neutral,Food and Drinks,"৳1,000–৳3,000",Yes,Sometimes,Definitely
+R0789,21,Female,Business Administration,3rd Year,Mobile Wallet,Upay,Occasionally,Easy Transaction Records,Easy,Neutral,Satisfied,Transport,"৳1,000–৳3,000",Yes,Sometimes,Definitely
+R0790,21,Male,Computer Science,2nd Year,Mobile Wallet,Nagad,Several Times a Week,Wide Acceptance,Neutral,Concerned,Satisfied,Transport,"Below ৳1,000",Yes,Never,Probably
+R0791,21,Male,Business Administration,4th Year,Mobile Wallet,Upay,Weekly,Easy Transaction Records,Easy,Neutral,Satisfied,Shopping,"৳3,001–৳5,000",Yes,Often,Probably
+R0792,22,Female,Computer Science,3rd Year,Debit/Credit Card,Amex,Occasionally,Rewards,Easy,Concerned,Neutral,Shopping,"Below ৳1,000",Yes,Often,Probably
+R0793,22,Female,Computer Science,4th Year,Mobile Wallet,Nagad,Several Times a Week,Cashback/Offers,Easy,Neutral,Very Satisfied,Utility Bills,"৳5,001–৳10,000",Yes,Never,Not Sure
+R0794,19,Male,Accounting,1st Year,Debit/Credit Card,Visa,Weekly,Online Payment,Neutral,Concerned,Satisfied,Food and Drinks,"৳5,001–৳10,000",Yes,Rarely,Probably
+R0795,21,Male,Pharmacy,3rd Year,Bank Transfer,BEFTN/RTGS,Weekly,Convenience,Easy,Concerned,Satisfied,Food and Drinks,"৳5,001–৳10,000",Yes,Never,Definitely
+R0796,18,Male,Electrical Engineering,1st Year,Bank Transfer,Branch Counter,Weekly,Suitable for Large Payments,Very Easy,Concerned,Neutral,Shopping,"৳3,001–৳5,000",Yes,Rarely,Definitely
+R0797,19,Male,Computer Science,1st Year,Bank Transfer,Branch Counter,Weekly,Suitable for Large Payments,Easy,Neutral,Very Satisfied,Shopping,"৳1,000–৳3,000",Yes,Never,Not Sure
+R0798,21,Female,Electrical Engineering,2nd Year,Cash,Cash,Weekly,No Internet Required,Very Easy,Neutral,Very Satisfied,Other,"৳3,001–৳5,000",No,Rarely,Definitely
+R0799,20,Female,Accounting,4th Year,Internet Banking,Bank App,Weekly,Security,Very Easy,Concerned,Satisfied,Transport,"৳1,000–৳3,000",Yes,Never,Not Sure
+R0800,20,Female,Accounting,2nd Year,Mobile Wallet,Nagad,Monthly,Wide Acceptance,Neutral,Not Concerned,Satisfied,Tuition/University Fees,"৳1,000–৳3,000",Yes,Never,Not Sure
